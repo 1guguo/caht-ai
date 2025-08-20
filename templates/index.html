@@ -139,7 +139,7 @@
     <!-- 主要内容区 -->
     <main class="flex-1 container mx-auto px-4 py-6 flex flex-col max-w-4xl">
         <!-- 对话历史区域 -->
-        <div id="chat-container" class="flex-1 overflow-y-auto scrollbar-hide mb-6 space-y-6 pb-24">
+        <div id="chat-container" class="flex-1 overflow-y-auto scrollbar-hide mb-6 space-y-6 pb-32 min-h-0 scroll-smooth">
             <!-- 欢迎消息 -->
             <div class="flex items-start space-x-3 animate-fade-in">
                 <div class="bg-primary text-white p-2 rounded-lg shrink-0">
@@ -347,6 +347,7 @@
             previewTimer = setTimeout(() => {
                 responseContentElem.innerHTML = formatAIResponse(fullText);
                 highlightCodeUnder(aiMsgElem);
+                scrollToBottom(); // 确保在内容更新后自动滚动
                 previewTimer = null; // 执行后重置定时器
             }, 180); // 180毫秒的延迟，可以根据需要调整
         }
@@ -450,9 +451,14 @@
             return thinkingDiv.id;
         }
         
-        // 滚动到最新消息
+        // 滚动到最新消息 (智能滚动：仅当用户已在底部时才自动滚动)
         function scrollToBottom() {
-            chatContainer.scrollTop = chatContainer.scrollHeight;
+            const isAtBottom = chatContainer.scrollHeight - chatContainer.scrollTop - chatContainer.clientHeight <= 1; // 允许有1px的误差
+            if (isAtBottom) {
+                setTimeout(() => {
+                    chatContainer.scrollTop = chatContainer.scrollHeight;
+                }, 0); // 使用setTimeout确保在DOM更新后执行滚动
+            }
         }
         
         // 获取AI响应（真实API）
