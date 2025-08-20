@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能对话助手</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    <!-- 引入 markdown-it 和 DOMPurify，替代手写正则解析并防止 XSS -->
+    <script src="https://cdn.jsdelivr.net/npm/markdown-it/dist/markdown-it.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        dark: '#1D2129',
+                        light: '#F2F3F5',
+                        'gray-light': '#E5E6EB',
+                        'gray-medium': '#C9CDD4',
+                        'gray-dark': '#86909C',
+                        'code-bg': '#2d2d2d'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['Consolas', 'Monaco', 'monospace']
+                    },
+                    boxShadow: {
+                        'card': '0 4px 12px rgba(0, 0, 0, 0.05)',
+                        'hover': '0 8px 24px rgba(0, 0, 0, 0.1)',
+                    }
+                },
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scrollbar-hide {
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .text-shadow {
+                text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            }
+            .bg-gradient {
+                background: linear-gradient(135deg, #165DFF 0%, #0A3CA0 100%);
+            }
+            .prose-custom h1 {
+                font-size: 1.5rem;
+                font-weight: bold;
+                margin-top: 1.5rem;
+                margin-bottom: 1rem;
+                color: #165DFF;
+            }
+            .prose-custom h2 {
+                font-size: 1.25rem;
+                font-weight: bold;
+                margin-top: 1.25rem;
+                margin-bottom: 0.75rem;
+                color: #1D2129;
+            }
+            .prose-custom p {
+                margin-bottom: 1rem;
+                line-height: 1.6;
+            }
+            .prose-custom ul {
+                list-style-type: disc;
+                margin-left: 1.5rem;
+                margin-bottom: 1rem;
+            }
+            .prose-custom li {
+                margin-bottom: 0.5rem;
+                line-height: 1.5;
+            }
+            .prose-custom pre {
+                background-color: #2d2d2d;
+                border-radius: 0.5rem;
+                padding: 1rem;
+                margin: 1rem 0;
+                overflow-x: auto;
+                transition: all 0.3s ease;
+            }
+            .prose-custom pre:hover {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+            .prose-custom code {
+                font-family: 'Consolas', 'Monaco', 'monospace';
+                font-size: 0.9rem;
+            }
+            .prose-custom strong {
+                color: #165DFF;
+                font-weight: 600;
+            }
+            .prose-custom hr {
+                border-color: #E5E6EB;
+                margin: 1.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="font-inter bg-light text-dark min-h-screen flex flex-col">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="bg-gradient text-white p-2 rounded-lg">
+                    <i class="fa fa-comments text-xl"></i>
+                </div>
+                <h1 class="text-xl font-bold text-primary">智能对话助手</h1>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-light transition-colors">
+                    <i class="fa fa-moon-o text-gray-dark"></i>
+                </button>
+                <button id="clear-chat" class="p-2 rounded-full hover:bg-gray-light transition-colors">
+                    <i class="fa fa-trash-o text-gray-dark"></i>
+                </button>
+                <div class="h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                    <i class="fa fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="flex-1 container mx-auto px-4 py-6 flex flex-col max-w-4xl">
+        <!-- 对话历史区域 -->
+        <div id="chat-container" class="flex-1 overflow-y-auto scrollbar-hide mb-6 space-y-6 pb-24">
+            <!-- 欢迎消息 -->
+            <div class="flex items-start space-x-3 animate-fade-in">
+                <div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                    <i class="fa fa-robot"></i>
+                </div>
+                <div class="bg-white rounded-2xl px-5 py-4 shadow-card max-w-[85%]">
+                    <p class="text-dark">您好！我是智能对话助手，有什么我可以帮助您的吗？</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 输入区域 -->
+        <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-light py-4 px-4 max-w-4xl mx-auto">
+            <div class="relative">
+                <textarea 
+                    id="user-input" 
+                    placeholder="请输入您的问题..." 
+                    class="w-full p-4 pr-16 pl-4 rounded-2xl border border-gray-light focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none min-h-[56px] max-h-[200px] overflow-y-auto"
+                ></textarea>
+                
+                <button 
+                    id="send-button" 
+                    class="absolute right-3 bottom-3 bg-primary hover:bg-primary/90 text-white rounded-full p-2.5 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                    disabled
+                >
+                    <i class="fa fa-paper-plane"></i>
+                </button>
+            </div>
+            
+            <div class="flex justify-between items-center mt-3 text-xs text-gray-dark">
+                <p>支持流式响应显示</p>
+                <p>按 Enter 发送，Shift+Enter 换行</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // DOM元素
+        const chatContainer = document.getElementById('chat-container');
+        const userInput = document.getElementById('user-input');
+        const sendButton = document.getElementById('send-button');
+        const clearChatButton = document.getElementById('clear-chat');
+        const themeToggle = document.getElementById('theme-toggle');
+        
+        // 会话ID，用于区分不同用户的对话
+        const sessionId = 'session_' + Date.now();
+        
+        // 页面加载时获取历史记录
+        window.addEventListener('DOMContentLoaded', () => {
+            loadChatHistory();
+        });
+        
+        // 加载聊天历史
+        function loadChatHistory() {
+            fetch(`/api/get_history/${sessionId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        // 清空当前聊天显示
+                        chatContainer.innerHTML = '';
+                        
+                        // 显示历史消息
+                        data.messages.forEach(msg => {
+                            addMessageToUI(msg.role, msg.content, false); // 不重新保存到数据库
+                        });
+                        
+                        // 如果没有历史消息，显示欢迎消息
+                        if (data.messages.length === 0) {
+                            addMessageToUI('assistant', '您好！我是智能对话助手，有什么我可以帮助您的吗？', false);
+                        }
+                        
+                        // 初始化代码高亮（只对容器内的代码块进行高亮）
+                        highlightCodeUnder(chatContainer);
+                    }
+                })
+                .catch(error => {
+                    console.error('加载历史记录失败:', error);
+                });
+        }
+        
+        // 消息历史记录
+        let messageHistory = [];
+        
+        // 检查输入框是否为空，更新发送按钮状态
+        userInput.addEventListener('input', () => {
+            sendButton.disabled = userInput.value.trim() === '';
+        });
+        
+        // 处理输入框的Enter和Shift+Enter事件
+        userInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                if (userInput.value.trim() !== '') {
+                    sendMessage();
+                }
+            }
+        });
+        
+        // 发送消息
+        sendButton.addEventListener('click', sendMessage);
+        
+        // 清除对话
+        clearChatButton.addEventListener('click', () => {
+            if (confirm('确定要清除所有对话记录吗？')) {
+                fetch(`/api/clear_history/${sessionId}`, {
+                    method: 'DELETE'
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        chatContainer.innerHTML = '';
+                        messageHistory = [];
+                        addMessageToUI('assistant', '您好！我是智能对话助手，有什么我可以帮助您的吗？', false);
+                    }
+                })
+                .catch(error => {
+                    console.error('清除历史记录失败:', error);
+                });
+            }
+        });
+        
+        // 切换主题
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const icon = themeToggle.querySelector('i');
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon-o');
+                icon.classList.add('fa-sun-o');
+                document.body.classList.add('bg-dark', 'text-white');
+                document.body.classList.remove('bg-light', 'text-dark');
+            } else {
+                icon.classList.remove('fa-sun-o');
+                icon.classList.add('fa-moon-o');
+                document.body.classList.add('bg-light', 'text-dark');
+                document.body.classList.remove('bg-dark', 'text-white');
+            }
+        });
+        
+        // 发送消息函数
+        function sendMessage() {
+            const userMessage = userInput.value.trim();
+            if (!userMessage) return;
+            
+            // 添加用户消息到UI
+            addMessageToUI('user', userMessage);
+            
+            // 保存到历史记录
+            messageHistory.push({
+                role: "user",
+                content: userMessage
+            });
+            
+            // 保存用户消息到数据库
+            saveMessageToDB('user', userMessage);
+            
+            // 清空输入框并禁用发送按钮
+            userInput.value = '';
+            sendButton.disabled = true;
+            
+            // 添加AI正在输入的状态
+            const thinkingMessageId = addThinkingMessage();
+            
+            // 调用AI API获取响应
+            getAIResponse(userMessage, thinkingMessageId);
+        }
+        
+        // 使用 markdown-it + DOMPurify 来渲染并清理 HTML，替代不可靠的正则实现
+        const md = window.markdownit({
+            html: false,
+            linkify: true,
+            typographer: true
+        });
+
+        function formatAIResponse(content) {
+            try {
+                const rendered = md.render(content || '');
+                // 使用 DOMPurify 清理 HTML，防止 XSS
+                return DOMPurify.sanitize(rendered);
+            } catch (e) {
+                // 出错时退回为简单转义文本
+                const esc = (content || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;');
+                return `<pre><code>${esc}</code></pre>`;
+            }
+        }
+
+        // 只对指定容器内的未处理过的代码块做 Prism 高亮
+        function highlightCodeUnder(container) {
+            if (!container) return;
+            const codeBlocks = container.querySelectorAll('pre code');
+            codeBlocks.forEach(cb => {
+                if (!cb.dataset.prismProcessed) {
+                    Prism.highlightElement(cb);
+                    cb.dataset.prismProcessed = '1';
+                }
+            });
+        }
+
+        // 节流的预览渲染：减少频繁渲染与高亮的开销
+        let previewTimer = null;
+        function schedulePreviewRender(fullText, aiMsgElem, responseContentElem) {
+            clearTimeout(previewTimer); // 清除任何现有定时器
+            previewTimer = setTimeout(() => {
+                responseContentElem.innerHTML = formatAIResponse(fullText);
+                highlightCodeUnder(aiMsgElem);
+                previewTimer = null; // 执行后重置定时器
+            }, 180); // 180毫秒的延迟，可以根据需要调整
+        }
+        
+        // 添加消息到UI
+        function addMessageToUI(role, content, saveToDB = true) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out]`;
+            
+            let avatar, messageBg, formattedContent;
+            
+            if (role === 'user') {
+                avatar = `<div class="bg-primary/10 text-primary p-2 rounded-lg shrink-0">
+                            <i class="fa fa-user"></i>
+                        </div>`;
+                messageBg = 'bg-primary text-white';
+                messageDiv.classList.add('justify-end');
+                formattedContent = `<p>${content}</p>`;
+            } else {
+                avatar = `<div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                            <i class="fa fa-robot"></i>
+                        </div>`;
+                messageBg = 'bg-white text-dark shadow-card prose-custom';
+                
+                // 格式化AI返回的内容
+                formattedContent = formatAIResponse(content);
+            }
+            
+            messageDiv.innerHTML = `
+                ${role === 'assistant' ? avatar : ''}
+                <div class="${messageBg} rounded-2xl px-5 py-4 max-w-[85%]">
+                    ${formattedContent}
+                </div>
+                ${role === 'user' ? avatar : ''}
+            `;
+            
+            chatContainer.appendChild(messageDiv);
+            
+            // 如果是AI消息，初始化代码高亮（只高亮该消息内的代码块）
+            if (role === 'assistant') {
+                setTimeout(() => {
+                    highlightCodeUnder(messageDiv);
+                }, 0);
+            }
+            
+            scrollToBottom();
+            
+            // 保存AI回复到数据库
+            if (role === 'assistant' && saveToDB) {
+                saveMessageToDB('assistant', content);
+            }
+            
+            return messageDiv;
+        }
+        
+        // 保存消息到数据库
+        function saveMessageToDB(role, content) {
+            fetch('/api/save_message', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({
+                    role: role,
+                    content: content,
+                    session_id: sessionId
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (!data.success) {
+                    console.error('保存消息失败:', data.error);
+                }
+            })
+            .catch(error => {
+                console.error('保存消息失败:', error);
+            });
+        }
+        
+        // 添加AI正在思考的消息
+        function addThinkingMessage() {
+            const thinkingDiv = document.createElement('div');
+            thinkingDiv.id = 'thinking-' + Date.now();
+            thinkingDiv.className = `flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out]`;
+            
+            thinkingDiv.innerHTML = `
+                <div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                    <i class="fa fa-robot"></i>
+                </div>
+                <div class="bg-white text-dark shadow-card rounded-2xl px-5 py-4 max-w-[85%]">
+                    <div class="flex space-x-1">
+                        <div class="h-2 w-2 bg-primary rounded-full animate-bounce [animation-delay:-0.3s]"></div>
+                        <div class="h-2 w-2 bg-primary rounded-full animate-bounce [animation-delay:-0.15s]"></div>
+                        <div class="h-2 w-2 bg-primary rounded-full animate-bounce"></div>
+                    </div>
+                </div>
+            `;
+            
+            chatContainer.appendChild(thinkingDiv);
+            scrollToBottom();
+            return thinkingDiv.id;
+        }
+        
+        // 滚动到最新消息
+        function scrollToBottom() {
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+        
+        // 获取AI响应（真实API）
+        function getAIResponse(userMessage, thinkingMessageId) {
+            // 构建请求数据
+            const requestData = {
+                messages: messageHistory,
+                session_id: sessionId
+            };
+            
+            // 移除"正在思考"消息
+            const thinkingElement = document.getElementById(thinkingMessageId);
+            if (thinkingElement) {
+                thinkingElement.remove();
+            }
+            
+            // 创建AI回复元素
+            const aiMessageElement = document.createElement('div');
+            aiMessageElement.className = `flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out]`;
+            aiMessageElement.innerHTML = `
+                <div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                    <i class="fa fa-robot"></i>
+                </div>
+                <div class="bg-white text-dark shadow-card prose-custom rounded-2xl px-5 py-4 max-w-[85%]">
+                    <p id="ai-response-content"></p>
+                </div>
+            `;
+            chatContainer.appendChild(aiMessageElement);
+            const responseContent = aiMessageElement.querySelector('#ai-response-content');
+            let fullResponse = '';
+            
+            // 调用后端API获取AI响应
+            fetch('/api/get_ai_response', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(requestData)
+            })
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error('API请求失败');
+                }
+                
+                // 处理流式响应
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder('utf-8');
+                
+                function readStream() {
+                    reader.read().then(({ done, value }) => {
+                        if (done) {
+                            // 流式传输完成
+                            messageHistory.push({
+                                role: "assistant",
+                                content: fullResponse
+                            });
+                            
+                            // 格式化并更新最终内容
+                            responseContent.innerHTML = formatAIResponse(fullResponse);
+                            highlightCodeUnder(aiMessageElement);
+                            return;
+                        }
+                        
+                        // 解码并处理收到的内容
+                        const chunk = decoder.decode(value, { stream: true });
+                        
+                        // 按行处理响应
+                        const lines = chunk.split('\n');
+                        for (const line of lines) {
+                            if (line.startsWith('data: ')) {
+                                const dataStr = line.substring(6); // 移除"data: "前缀
+                                if (dataStr === '[DONE]') {
+                                    // 完成
+                                    messageHistory.push({
+                                        role: "assistant",
+                                        content: fullResponse
+                                    });
+                                    
+                                    // 格式化并更新最终内容
+                                    responseContent.innerHTML = formatAIResponse(fullResponse);
+                                    highlightCodeUnder(aiMessageElement);
+                                    return;
+                                }
+                                
+                                try {
+                                    const dataJson = JSON.parse(dataStr);
+                                    if (dataJson.choices && dataJson.choices.length > 0) {
+                                        const delta = dataJson.choices[0].delta || {};
+                                        const content = delta.content || '';
+                                        fullResponse += content;
+                                        // 使用节流渲染预览，减少重复渲染和高亮开销
+                                        schedulePreviewRender(fullResponse, aiMessageElement, responseContent);
+                                        scrollToBottom();
+                                    }
+                                } catch (e) {
+                                    // 忽略解析错误
+                                }
+                            }
+                        }
+                        
+                        // 继续读取流
+                        readStream();
+                    }).catch(error => {
+                        console.error('流读取错误:', error);
+                        responseContent.textContent = '抱歉，获取响应时出现错误。';
+                    });
+                }
+                
+                // 开始读取流
+                readStream();
+            })
+            .catch(error => {
+                console.error('API调用错误:', error);
+                // 显示错误消息
+                responseContent.textContent = '抱歉，暂时无法获取响应，请稍后再试。';
+            });
+        }
+    </script>
+</body>
+</html>

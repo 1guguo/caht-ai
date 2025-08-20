@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能对话助手</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        dark: '#1D2129',
+                        light: '#F2F3F5',
+                        'gray-light': '#E5E6EB',
+                        'gray-medium': '#C9CDD4',
+                        'gray-dark': '#86909C',
+                        'code-bg': '#2d2d2d'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'system-ui', 'sans-serif'],
+                        mono: ['Consolas', 'Monaco', 'monospace']
+                    },
+                    boxShadow: {
+                        'card': '0 4px 12px rgba(0, 0, 0, 0.05)',
+                        'hover': '0 8px 24px rgba(0, 0, 0, 0.1)',
+                    }
+                },
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scrollbar-hide {
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .text-shadow {
+                text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            }
+            .bg-gradient {
+                background: linear-gradient(135deg, #165DFF 0%, #0A3CA0 100%);
+            }
+            .prose-custom h1 {
+                font-size: 1.5rem;
+                font-weight: bold;
+                margin-top: 1.5rem;
+                margin-bottom: 1rem;
+                color: #165DFF;
+            }
+            .prose-custom h2 {
+                font-size: 1.25rem;
+                font-weight: bold;
+                margin-top: 1.25rem;
+                margin-bottom: 0.75rem;
+                color: #1D2129;
+            }
+            .prose-custom p {
+                margin-bottom: 1rem;
+                line-height: 1.6;
+            }
+            .prose-custom ul {
+                list-style-type: disc;
+                margin-left: 1.5rem;
+                margin-bottom: 1rem;
+            }
+            .prose-custom li {
+                margin-bottom: 0.5rem;
+                line-height: 1.5;
+            }
+            .prose-custom pre {
+                background-color: #2d2d2d;
+                border-radius: 0.5rem;
+                padding: 1rem;
+                margin: 1rem 0;
+                overflow-x: auto;
+                transition: all 0.3s ease;
+            }
+            .prose-custom pre:hover {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            }
+            .prose-custom code {
+                font-family: 'Consolas', 'Monaco', monospace;
+                font-size: 0.9rem;
+            }
+            .prose-custom strong {
+                color: #165DFF;
+                font-weight: 600;
+            }
+            .prose-custom hr {
+                border-color: #E5E6EB;
+                margin: 1.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="font-inter bg-light text-dark min-h-screen flex flex-col">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="bg-gradient text-white p-2 rounded-lg">
+                    <i class="fa fa-comments text-xl"></i>
+                </div>
+                <h1 class="text-xl font-bold text-primary">智能对话助手</h1>
+            </div>
+            
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="p-2 rounded-full hover:bg-gray-light transition-colors">
+                    <i class="fa fa-moon-o text-gray-dark"></i>
+                </button>
+                <button id="clear-chat" class="p-2 rounded-full hover:bg-gray-light transition-colors">
+                    <i class="fa fa-trash-o text-gray-dark"></i>
+                </button>
+                <div class="h-8 w-8 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                    <i class="fa fa-user"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="flex-1 container mx-auto px-4 py-6 flex flex-col max-w-4xl">
+        <!-- 对话历史区域 -->
+        <div id="chat-container" class="flex-1 overflow-y-auto scrollbar-hide mb-6 space-y-6 pb-24">
+            <!-- 用户问题 -->
+            <div class="flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out] justify-end">
+                <div class="bg-primary text-white rounded-2xl px-5 py-4 max-w-[85%]">
+                    <p>请解释一下冒泡排序算法，并提供Python实现代码</p>
+                </div>
+                <div class="bg-primary/10 text-primary p-2 rounded-lg shrink-0">
+                    <i class="fa fa-user"></i>
+                </div>
+            </div>
+            
+            <!-- AI回复 -->
+            <div class="flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out]">
+                <div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                    <i class="fa fa-robot"></i>
+                </div>
+                <div class="bg-white text-dark shadow-card prose-custom rounded-2xl px-5 py-4 max-w-[85%]">
+                    <p>当然！以下是用 Python 实现的<strong>冒泡排序（Bubble Sort）算法</strong>，并附有详细注释和示例：</p>
+                    <hr class="my-4 border-gray-light">
+                    <h2>✅ <strong>核心思想</strong></h2>
+                    <p>重复遍历数组，比较相邻元素的大小，如果顺序错误就交换它们。每一轮遍历会将当前未排序部分的最大值“冒”到末尾。经过多轮这样的操作后，整个数组逐渐变得有序。</p>
+                    <hr class="my-4 border-gray-light">
+                    <h1>🔧 Python 实现代码如下：</h1>
+                    <pre><code class="language-python">def bubble_sort(arr):
+    n = len(arr)
+    # 外层循环控制所有可能的轮次（最多 n−1 次）
+    for i in range(n - 1):
+        # 内层循环负责每轮的实际比较与交换
+        swapped = False  # 标记本轮是否发生过交换
+        for j in range(n - i - 1):
+            if arr[j] > arr[j + 1]:
+                # 如果前一个比后一个大，则交换位置
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+                swapped = True
+        # 如果某一趟没有发生任何交换，说明已经排好序了，提前结束
+        if not swapped:
+            break
+    return arr
+
+# 测试例子 🔍
+if __name__ == "__main__":
+    sample_list = [64, 34, 25, 12, 22, 11, 90]
+    print("原始列表:", sample_list)
+    sorted_list = bubble_sort(sample_list.copy())
+    print("排序结果:", sorted_list)</code></pre>
+                    <hr class="my-4 border-gray-light">
+                    <h1>📌 特点说明：</h1>
+                    <ul>
+                        <li><strong>稳定性</strong>：相同元素的相对位置不会改变 → 是稳定排序。</li>
+                        <li><strong>时间复杂度</strong>：
+                            <ul>
+                                <li>最好情况 O(n)（已有序时通过 <code>swapped</code> 优化）；</li>
+                                <li>最坏/平均情况 O(n²)，效率较低，适合小规模数据教学使用。</li>
+                            </ul>
+                        </li>
+                        <li><strong>空间复杂度</strong>：O(1)，原地排序无需额外空间。</li>
+                    </ul>
+                    <hr class="my-4 border-gray-light">
+                    <h1>💡 可选变体（稍作修改即可）：</h1>
+                    <p>你可以很容易地改成降序排列，只需把判断条件反过来：</p>
+                    <pre><code class="language-python">if arr[j] < arr[j + 1]:</code></pre>
+                    <p>或者支持自定义比较函数来实现更复杂的规则。</p>
+                    <hr class="my-4 border-gray-light">
+                    <p>如果你希望看到其他语言版本的冒泡排序（如 C++、Java、JavaScript），也可以告诉我！</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 输入区域 -->
+        <div class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-light py-4 px-4 max-w-4xl mx-auto">
+            <div class="relative">
+                <textarea 
+                    id="user-input" 
+                    placeholder="请输入您的问题..." 
+                    class="w-full p-4 pr-16 pl-4 rounded-2xl border border-gray-light focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all resize-none min-h-[56px] max-h-[200px] overflow-y-auto"
+                ></textarea>
+                
+                <button 
+                    id="send-button" 
+                    class="absolute right-3 bottom-3 bg-primary hover:bg-primary/90 text-white rounded-full p-2.5 transition-all disabled:opacity-50 disabled:cursor-not-allowed"
+                >
+                    <i class="fa fa-paper-plane"></i>
+                </button>
+            </div>
+            
+            <div class="flex justify-between items-center mt-3 text-xs text-gray-dark">
+                <p>支持富文本和代码展示</p>
+                <p>按 Enter 发送，Shift+Enter 换行</p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // DOM元素
+        const chatContainer = document.getElementById('chat-container');
+        const userInput = document.getElementById('user-input');
+        const sendButton = document.getElementById('send-button');
+        const clearChatButton = document.getElementById('clear-chat');
+        const themeToggle = document.getElementById('theme-toggle');
+        
+        // 初始化代码高亮
+        document.addEventListener('DOMContentLoaded', () => {
+            const codeBlocks = document.querySelectorAll('pre code');
+            codeBlocks.forEach(block => {
+                Prism.highlightElement(block);
+            });
+            
+            // 滚动到最新消息
+            scrollToBottom();
+        });
+        
+        // 检查输入框是否为空，更新发送按钮状态
+        userInput.addEventListener('input', () => {
+            sendButton.disabled = userInput.value.trim() === '';
+        });
+        
+        // 处理输入框的Enter和Shift+Enter事件
+        userInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                if (userInput.value.trim() !== '') {
+                    // 这里可以添加发送消息的逻辑
+                    alert('消息已发送: ' + userInput.value.trim());
+                    userInput.value = '';
+                    sendButton.disabled = true;
+                }
+            }
+        });
+        
+        // 发送按钮点击事件
+        sendButton.addEventListener('click', () => {
+            if (userInput.value.trim() !== '') {
+                alert('消息已发送: ' + userInput.value.trim());
+                userInput.value = '';
+                sendButton.disabled = true;
+            }
+        });
+        
+        // 清除对话
+        clearChatButton.addEventListener('click', () => {
+            if (confirm('确定要清除所有对话记录吗？')) {
+                chatContainer.innerHTML = '';
+                // 添加欢迎消息
+                const welcomeDiv = document.createElement('div');
+                welcomeDiv.className = 'flex items-start space-x-3 animate-[fadeIn_0.3s_ease-in-out]';
+                welcomeDiv.innerHTML = `
+                    <div class="bg-primary text-white p-2 rounded-lg shrink-0">
+                        <i class="fa fa-robot"></i>
+                    </div>
+                    <div class="bg-white text-dark shadow-card rounded-2xl px-5 py-4 max-w-[85%]">
+                        <p class="text-dark">您好！我是智能对话助手，有什么我可以帮助您的吗？</p>
+                    </div>
+                `;
+                chatContainer.appendChild(welcomeDiv);
+                scrollToBottom();
+            }
+        });
+        
+        // 切换主题
+        themeToggle.addEventListener('click', () => {
+            document.body.classList.toggle('dark-mode');
+            const icon = themeToggle.querySelector('i');
+            if (document.body.classList.contains('dark-mode')) {
+                icon.classList.remove('fa-moon-o');
+                icon.classList.add('fa-sun-o');
+                document.body.classList.add('bg-dark', 'text-white');
+                document.body.classList.remove('bg-light', 'text-dark');
+                document.querySelectorAll('.bg-white').forEach(el => {
+                    el.classList.remove('bg-white', 'text-dark');
+                    el.classList.add('bg-dark-800', 'text-white');
+                });
+            } else {
+                icon.classList.remove('fa-sun-o');
+                icon.classList.add('fa-moon-o');
+                document.body.classList.add('bg-light', 'text-dark');
+                document.body.classList.remove('bg-dark', 'text-white');
+                document.querySelectorAll('.bg-dark-800').forEach(el => {
+                    el.classList.remove('bg-dark-800', 'text-white');
+                    el.classList.add('bg-white', 'text-dark');
+                });
+            }
+        });
+        
+        // 滚动到最新消息
+        function scrollToBottom() {
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+    </script>
+</body>
+</html>
+    

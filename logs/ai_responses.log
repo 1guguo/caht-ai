@@ -1,0 +1,651 @@
+2025-08-20 22:44:55,185 - WARNING -  * Debugger is active!
+2025-08-20 22:44:55,187 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:45:07,087 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:45:07,087 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:45:07,087 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:45:07,950 - WARNING -  * Debugger is active!
+2025-08-20 22:45:07,951 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:45:16,507 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\config.py', reloading
+2025-08-20 22:45:16,508 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:45:16,508 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\config.py', reloading
+2025-08-20 22:45:16,509 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:45:16,509 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\config.py', reloading
+2025-08-20 22:45:17,721 - WARNING -  * Debugger is active!
+2025-08-20 22:45:17,722 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:45:31,722 - INFO - 127.0.0.1 - - [20/Aug/2025 22:45:31] "GET / HTTP/1.1" 200 -
+2025-08-20 22:45:31,854 - INFO - 127.0.0.1 - - [20/Aug/2025 22:45:31] "GET /api/get_history/session_1755701131841 HTTP/1.1" 200 -
+2025-08-20 22:45:40,273 - INFO - 127.0.0.1 - - [20/Aug/2025 22:45:40] "POST /api/save_message HTTP/1.1" 200 -
+2025-08-20 22:45:40,736 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701143,"choices":[{"delta":{"role":"assistant","content":"��Ȼ"},"index":0}]}
+2025-08-20 22:45:40,737 - INFO - 127.0.0.1 - - [20/Aug/2025 22:45:40] "POST /api/get_ai_response HTTP/1.1" 200 -
+2025-08-20 22:45:40,834 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701143,"choices":[{"delta":{"role":"assistant","content":"��������"},"index":0}]}
+2025-08-20 22:45:40,936 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701143,"choices":[{"delta":{"role":"assistant","content":"�� **Python"},"index":0}]}
+2025-08-20 22:45:41,034 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701143,"choices":[{"delta":{"role":"assistant","content":"** ʵ�ֵ�"},"index":0}]}
+2025-08-20 22:45:41,234 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701144,"choices":[{"delta":{"role":"assistant","content":"��������QuickSort"},"index":0}]}
+2025-08-20 22:45:41,414 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701144,"choices":[{"delta":{"role":"assistant","content":"���㷨��������ϸע��"},"index":0}]}
+2025-08-20 22:45:42,094 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701144,"choices":[{"delta":{"role":"assistant","content":"��ʾ����\n\n---\n"},"index":0}]}
+2025-08-20 22:45:42,534 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701145,"choices":[{"delta":{"role":"assistant","content":"\n### \u2705 **����˼��**"},"index":0}]}
+2025-08-20 22:45:43,204 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701146,"choices":[{"delta":{"role":"assistant","content":"  \nͨ��ѡ��һ������׼ֵ"},"index":0}]}
+2025-08-20 22:45:43,614 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701146,"choices":[{"delta":{"role":"assistant","content":"����pivot�����������Ϊ�����֣�"},"index":0}]}
+2025-08-20 22:45:44,026 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701146,"choices":[{"delta":{"role":"assistant","content":"�������Ԫ��С�ڵ��ڻ�׼���ұ�"},"index":0}]}
+2025-08-20 22:45:44,794 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701147,"choices":[{"delta":{"role":"assistant","content":"����Ԫ�ش��ڵ��ڻ�׼��Ȼ��ݹ�"},"index":0}]}
+2025-08-20 22:45:45,184 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701148,"choices":[{"delta":{"role":"assistant","content":"�ض����������������ͬ����"},"index":0}]}
+2025-08-20 22:45:45,604 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701148,"choices":[{"delta":{"role":"assistant","content":"�����յõ��������С�\n\n"},"index":0}]}
+2025-08-20 22:45:46,004 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701148,"choices":[{"delta":{"role":"assistant","content":"---\n\n#### \U0001f527 **"},"index":0}]}
+2025-08-20 22:45:46,404 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701149,"choices":[{"delta":{"role":"assistant","content":"����"},"index":0}]}
+2025-08-20 22:45:46,744 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701149,"choices":[{"delta":{"role":"assistant","content":"ʵ�� (ԭ��"},"index":0}]}
+2025-08-20 22:45:47,146 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701149,"choices":[{"delta":{"role":"assistant","content":"������ Lomuto"},"index":0}]}
+2025-08-20 22:45:47,534 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701150,"choices":[{"delta":{"role":"assistant","content":" Partition)**\n```"},"index":0}]}
+2025-08-20 22:45:47,964 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701150,"choices":[{"delta":{"role":"assistant","content":"python\ndef quicksort(arr"},"index":0}]}
+2025-08-20 22:45:48,354 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701151,"choices":[{"delta":{"role":"assistant","content":", low=0, high=None"},"index":0}]}
+2025-08-20 22:45:48,764 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701151,"choices":[{"delta":{"role":"assistant","content":"):\n    if high is None:"},"index":0}]}
+2025-08-20 22:45:49,066 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701151,"choices":[{"delta":{"role":"assistant","content":"\n        high = len(arr)"},"index":0}]}
+2025-08-20 22:45:49,344 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701152,"choices":[{"delta":{"role":"assistant","content":" - 1\n    # ��ֹ"},"index":0}]}
+2025-08-20 22:45:49,644 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701152,"choices":[{"delta":{"role":"assistant","content":"�����������鳤��\u003c=1"},"index":0}]}
+2025-08-20 22:45:50,044 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701152,"choices":[{"delta":{"role":"assistant","content":"ʱ��������\n    if low "},"index":0}]}
+2025-08-20 22:45:50,334 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701153,"choices":[{"delta":{"role":"assistant","content":"\u003c high:\n        # ��ȡ�ָ�"},"index":0}]}
+2025-08-20 22:45:50,634 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701153,"choices":[{"delta":{"role":"assistant","content":"��������ʹ����pivot "},"index":0}]}
+2025-08-20 22:45:50,934 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701153,"choices":[{"delta":{"role":"assistant","content":"\u003c�Ҳ�\n        p = partition(arr"},"index":0}]}
+2025-08-20 22:45:51,216 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701154,"choices":[{"delta":{"role":"assistant","content":", low, high)\n        #"},"index":0}]}
+2025-08-20 22:45:51,454 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701154,"choices":[{"delta":{"role":"assistant","content":" �ݹ鴦������������\n       "},"index":0}]}
+2025-08-20 22:45:51,754 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701154,"choices":[{"delta":{"role":"assistant","content":" quicksort(arr, low, p"},"index":0}]}
+2025-08-20 22:45:52,034 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701154,"choices":[{"delta":{"role":"assistant","content":" - 1)   # ��"},"index":0}]}
+2025-08-20 22:45:52,324 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701155,"choices":[{"delta":{"role":"assistant","content":"�벿��\n        quicksort(arr"},"index":0}]}
+2025-08-20 22:45:52,634 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701155,"choices":[{"delta":{"role":"assistant","content":", p + 1, high)"},"index":0}]}
+2025-08-20 22:45:53,044 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701155,"choices":[{"delta":{"role":"assistant","content":"  # �Ұ벿��\n\n"},"index":0}]}
+2025-08-20 22:45:53,454 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701156,"choices":[{"delta":{"role":"assistant","content":"def partition(arr, low, high"},"index":0}]}
+2025-08-20 22:45:53,893 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701156,"choices":[{"delta":{"role":"assistant","content":"):\n    # ѡ�����һ��Ԫ��"},"index":0}]}
+2025-08-20 22:45:54,204 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701157,"choices":[{"delta":{"role":"assistant","content":"��Ϊ��׼(Ҳ����ѡ��/��"},"index":0}]}
+2025-08-20 22:45:54,644 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701157,"choices":[{"delta":{"role":"assistant","content":"/����Ȳ����Ż�����)\n"},"index":0}]}
+2025-08-20 22:45:55,064 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701157,"choices":[{"delta":{"role":"assistant","content":"    pivot = arr[high]\n"},"index":0}]}
+2025-08-20 22:45:55,364 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701158,"choices":[{"delta":{"role":"assistant","content":"    i = low      # iָ��"},"index":0}]}
+2025-08-20 22:45:55,777 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701158,"choices":[{"delta":{"role":"assistant","content":"��ǰ�Ѵ��������β��+1��λ��"},"index":0}]}
+2025-08-20 22:45:56,084 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701158,"choices":[{"delta":{"role":"assistant","content":"������һ���������λ�ã�\n"},"index":0}]}
+2025-08-20 22:45:56,377 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701159,"choices":[{"delta":{"role":"assistant","content":"    for j in range(low,"},"index":0}]}
+2025-08-20 22:45:56,725 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701159,"choices":[{"delta":{"role":"assistant","content":" high):\n        if arr[j"},"index":0}]}
+2025-08-20 22:45:57,109 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701159,"choices":[{"delta":{"role":"assistant","content":"] \u003c= pivot:          # ���"},"index":0}]}
+2025-08-20 22:45:57,414 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701160,"choices":[{"delta":{"role":"assistant","content":"��ǰԪ��\u003c=��׼ֵ\n            "},"index":0}]}
+2025-08-20 22:45:57,729 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701160,"choices":[{"delta":{"role":"assistant","content":"arr[i], arr[j]"},"index":0}]}
+2025-08-20 22:45:58,039 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701160,"choices":[{"delta":{"role":"assistant","content":" = arr[j], arr[i"},"index":0}]}
+2025-08-20 22:45:58,454 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701161,"choices":[{"delta":{"role":"assistant","content":"]  # ������ǰ��"},"index":0}]}
+2025-08-20 22:45:58,753 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701161,"choices":[{"delta":{"role":"assistant","content":"��\n            i += 1                  "},"index":0}]}
+2025-08-20 22:45:59,053 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701161,"choices":[{"delta":{"role":"assistant","content":" # ���·ֽ���λ��\n"},"index":0}]}
+2025-08-20 22:45:59,353 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701162,"choices":[{"delta":{"role":"assistant","content":"    # ��󽫻�׼�ŵ���ȷ"},"index":0}]}
+2025-08-20 22:45:59,664 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701162,"choices":[{"delta":{"role":"assistant","content":"λ�ã���ʱi����������"},"index":0}]}
+2025-08-20 22:45:59,904 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701162,"choices":[{"delta":{"role":"assistant","content":"��λ�ã�\n    arr[i],"},"index":0}]}
+2025-08-20 22:46:00,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701163,"choices":[{"delta":{"role":"assistant","content":" arr[high] = arr[high"},"index":0}]}
+2025-08-20 22:46:00,503 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701163,"choices":[{"delta":{"role":"assistant","content":"], arr[i]\n    return"},"index":0}]}
+2025-08-20 22:46:00,743 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701163,"choices":[{"delta":{"role":"assistant","content":" i                         # �����µĻ�׼��"},"index":0}]}
+2025-08-20 22:46:00,974 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701163,"choices":[{"delta":{"role":"assistant","content":"��\n```\n\n---\n\n"},"index":0}]}
+2025-08-20 22:46:01,203 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701164,"choices":[{"delta":{"role":"assistant","content":"#### \U0001f4cc **ʹ��ʾ��**\n"},"index":0}]}
+2025-08-20 22:46:01,433 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701164,"choices":[{"delta":{"role":"assistant","content":"```python\nnums = [3"},"index":0}]}
+2025-08-20 22:46:01,663 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701164,"choices":[{"delta":{"role":"assistant","content":", 6, 8, "},"index":0}]}
+2025-08-20 22:46:01,893 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701164,"choices":[{"delta":{"role":"assistant","content":"10, 1, 2"},"index":0}]}
+2025-08-20 22:46:02,123 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701164,"choices":[{"delta":{"role":"assistant","content":", 1]\nquicksort"},"index":0}]}
+2025-08-20 22:46:02,403 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701165,"choices":[{"delta":{"role":"assistant","content":"(nums)\nprint(num"},"index":0}]}
+2025-08-20 22:46:02,693 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701165,"choices":[{"delta":{"role":"assistant","content":"s)  # ���: ["},"index":0}]}
+2025-08-20 22:46:02,923 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701165,"choices":[{"delta":{"role":"assistant","content":"1, 1, 2,"},"index":0}]}
+2025-08-20 22:46:03,154 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701165,"choices":[{"delta":{"role":"assistant","content":" 3, 6, 8"},"index":0}]}
+2025-08-20 22:46:03,433 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701166,"choices":[{"delta":{"role":"assistant","content":", 10]\n```\n"},"index":0}]}
+2025-08-20 22:46:03,663 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701166,"choices":[{"delta":{"role":"assistant","content":"\n---\n\n#### \u2699\ufe0f"},"index":0}]}
+2025-08-20 22:46:03,893 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701166,"choices":[{"delta":{"role":"assistant","content":" **"},"index":0}]}
+2025-08-20 22:46:04,114 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701166,"choices":[{"delta":{"role":"assistant","content":"�������Ż�"},"index":0}]}
+2025-08-20 22:46:04,343 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701167,"choices":[{"delta":{"role":"assistant","content":"����**\n1."},"index":0}]}
+2025-08-20 22:46:04,573 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701167,"choices":[{"delta":{"role":"assistant","content":" **�������׼ѡ��**"},"index":0}]}
+2025-08-20 22:46:04,803 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701167,"choices":[{"delta":{"role":"assistant","content":" �� ����������"},"index":0}]}
+2025-08-20 22:46:05,033 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701167,"choices":[{"delta":{"role":"assistant","content":"�����������鵼��O(n"},"index":0}]}
+2025-08-20 22:46:05,263 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701168,"choices":[{"delta":{"role":"assistant","content":"\xb2)���Ӷȣ���  \n   "},"index":0}]}
+2025-08-20 22:46:05,553 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701168,"choices":[{"delta":{"role":"assistant","content":"```python\n   import random\n   "},"index":0}]}
+2025-08-20 22:46:05,856 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701168,"choices":[{"delta":{"role":"assistant","content":"def choose_pivot(low, high"},"index":0}]}
+2025-08-20 22:46:06,073 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701168,"choices":[{"delta":{"role":"assistant","content":"): return random.randint(low"},"index":0}]}
+2025-08-20 22:46:06,363 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701169,"choices":[{"delta":{"role":"assistant","content":", high)\n   ```\n2"},"index":0}]}
+2025-08-20 22:46:06,653 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701169,"choices":[{"delta":{"role":"assistant","content":". **�����з�** ��"},"index":0}]}
+2025-08-20 22:46:06,934 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701169,"choices":[{"delta":{"role":"assistant","content":" ��Ч���������ظ�Ԫ�أ�D"},"index":0}]}
+2025-08-20 22:46:07,223 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701170,"choices":[{"delta":{"role":"assistant","content":"utch National Flag Problem����\n3"},"index":0}]}
+2025-08-20 22:46:07,453 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701170,"choices":[{"delta":{"role":"assistant","content":". **β�ݹ��Ż�** �� "},"index":0}]}
+2025-08-20 22:46:07,747 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701170,"choices":[{"delta":{"role":"assistant","content":"תΪ��������ջ��ȿ�����\n"},"index":0}]}
+2025-08-20 22:46:08,033 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701170,"choices":[{"delta":{"role":"assistant","content":"4. **С������ò���"},"index":0}]}
+2025-08-20 22:46:08,313 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701171,"choices":[{"delta":{"role":"assistant","content":"** �� ��Ϊ�� n��Сʱ����"},"index":0}]}
+2025-08-20 22:46:08,543 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701171,"choices":[{"delta":{"role":"assistant","content":"������졣\n\n---\n\n"},"index":0}]}
+2025-08-20 22:46:08,833 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701171,"choices":[{"delta":{"role":"assistant","content":"#### \U0001f4a1 **ʱ�临�Ӷȷ���**"},"index":0}]}
+2025-08-20 22:46:09,123 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701171,"choices":[{"delta":{"role":"assistant","content":"\n| ���       | ʱ��"},"index":0}]}
+2025-08-20 22:46:09,403 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701172,"choices":[{"delta":{"role":"assistant","content":"���Ӷ� |\n|------------|--"},"index":0}]}
+2025-08-20 22:46:09,693 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701172,"choices":[{"delta":{"role":"assistant","content":"----------|\n| ƽ�����   "},"index":0}]}
+2025-08-20 22:46:09,997 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701172,"choices":[{"delta":{"role":"assistant","content":" | O(n log n) |"},"index":0}]}
+2025-08-20 22:46:10,273 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701173,"choices":[{"delta":{"role":"assistant","content":"\n| ������    | O"},"index":0}]}
+2025-08-20 22:46:10,563 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701173,"choices":[{"delta":{"role":"assistant","content":"(n log n) |\n|"},"index":0}]}
+2025-08-20 22:46:10,853 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701173,"choices":[{"delta":{"role":"assistant","content":" ����*   |"},"index":0}]}
+2025-08-20 22:46:11,133 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701173,"choices":[{"delta":{"role":"assistant","content":" O(n\xb2)      |\n"},"index":0}]}
+2025-08-20 22:46:11,363 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701174,"choices":[{"delta":{"role":"assistant","content":"\u003e *ע���������ÿ��"},"index":0}]}
+2025-08-20 22:46:11,653 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701174,"choices":[{"delta":{"role":"assistant","content":"���ּ���ƽ��ʱ��������"},"index":0}]}
+2025-08-20 22:46:11,933 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701174,"choices":[{"delta":{"role":"assistant","content":"/���������ҹ̶�ѡ��"},"index":0}]}
+2025-08-20 22:46:12,223 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701175,"choices":[{"delta":{"role":"assistant","content":"����Ϊpivot������ͨ���������"},"index":0}]}
+2025-08-20 22:46:12,513 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701175,"choices":[{"delta":{"role":"assistant","content":"����ȡ�еȲ��Թ�ܡ�*"},"index":0}]}
+2025-08-20 22:46:12,903 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701175,"choices":[{"delta":{"role":"assistant","content":"\n\n---\n\n#### \U0001f4da"},"index":0}]}
+2025-08-20 22:46:13,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701176,"choices":[{"delta":{"role":"assistant","content":" **�Ա����������㷨**\n|"},"index":0}]}
+2025-08-20 22:46:13,584 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701176,"choices":[{"delta":{"role":"assistant","content":" �㷨       | ����                     |"},"index":0}]}
+2025-08-20 22:46:13,873 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701176,"choices":[{"delta":{"role":"assistant","content":" ����               |\n|------------"},"index":0}]}
+2025-08-20 22:46:14,164 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701176,"choices":[{"delta":{"role":"assistant","content":"|--------------------------|-------------------|\n"},"index":0}]}
+2025-08-20 22:46:14,453 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"| ����       | ƽ��"},"index":0}]}
+2025-08-20 22:46:14,743 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"Ч�ʸߡ�ԭ������      | "},"index":0}]}
+2025-08-20 22:46:14,763 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"���ȶ����������ݷֲ� |\n|"},"index":0}]}
+2025-08-20 22:46:14,763 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":" �鲢����   | "},"index":0}]}
+2025-08-20 22:46:14,773 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"�ȶ����ʺ������ṹ        |"},"index":0}]}
+2025-08-20 22:46:14,783 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":" �����ռ�         |\n|"},"index":0}]}
+2025-08-20 22:46:14,793 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":" ������     | ���"},"index":0}]}
+2025-08-20 22:46:14,803 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"�Ѻá�O(n)����"},"index":0}]}
+2025-08-20 22:46:14,813 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"        | ����ֲ��Խϲ�    "},"index":0}]}
+2025-08-20 22:46:14,823 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":" |\n\n�����Ҫ��һ����չ��"},"index":0}]}
+2025-08-20 22:46:14,833 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"����ǵݹ�ʵ�֡���·��"},"index":0}]}
+2025-08-20 22:46:14,873 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b2858@dx198c7f166d69a4b532","id":"cha000b2858@dx198c7f166d69a4b532","created":1755701177,"choices":[{"delta":{"role":"assistant","content":"�ŵȣ������Ը�����Ŷ��"},"index":0}],"usage":{"prompt_tokens":4,"completion_tokens":911,"total_tokens":915}}
+2025-08-20 22:46:14,873 - INFO - AI Raw Chunk: data: [DONE]
+2025-08-20 22:46:14,873 - INFO - AI Full Response: ��Ȼ���������� **Python** ʵ�ֵĿ�������QuickSort���㷨��������ϸע�ͺ�ʾ����
+
+---
+
+### \u2705 **����˼��**  
+ͨ��ѡ��һ������׼ֵ����pivot�����������Ϊ�����֣��������Ԫ��С�ڵ��ڻ�׼���ұ�����Ԫ�ش��ڵ��ڻ�׼��Ȼ��ݹ�ض����������������ͬ���������յõ��������С�
+
+---
+
+#### \U0001f527 **����ʵ�� (ԭ�ط����� Lomuto Partition)**
+```python
+def quicksort(arr, low=0, high=None):
+    if high is None:
+        high = len(arr) - 1
+    # ��ֹ�����������鳤��<=1ʱ��������
+    if low < high:
+        # ��ȡ�ָ��������ʹ����pivot <�Ҳ�
+        p = partition(arr, low, high)
+        # �ݹ鴦������������
+        quicksort(arr, low, p - 1)   # ��벿��
+        quicksort(arr, p + 1, high)  # �Ұ벿��
+
+def partition(arr, low, high):
+    # ѡ�����һ��Ԫ����Ϊ��׼(Ҳ����ѡ��/��/����Ȳ����Ż�����)
+    pivot = arr[high]
+    i = low      # iָ��ǰ�Ѵ��������β��+1��λ�ã�����һ���������λ�ã�
+    for j in range(low, high):
+        if arr[j] <= pivot:          # �����ǰԪ��<=��׼ֵ
+            arr[i], arr[j] = arr[j], arr[i]  # ������ǰ���
+            i += 1                   # ���·ֽ���λ��
+    # ��󽫻�׼�ŵ���ȷλ�ã���ʱi���������ڵ�λ�ã�
+    arr[i], arr[high] = arr[high], arr[i]
+    return i                         # �����µĻ�׼�±�
+```
+
+---
+
+#### \U0001f4cc **ʹ��ʾ��**
+```python
+nums = [3, 6, 8, 10, 1, 2, 1]
+quicksort(nums)
+print(nums)  # ���: [1, 1, 2, 3, 6, 8, 10]
+```
+
+---
+
+#### \u2699\ufe0f **�������Ż�����**
+1. **�������׼ѡ��** �� ���������������������鵼��O(n\xb2)���Ӷȣ���  
+   ```python
+   import random
+   def choose_pivot(low, high): return random.randint(low, high)
+   ```
+2. **�����з�** �� ��Ч���������ظ�Ԫ�أ�Dutch National Flag Problem����
+3. **β�ݹ��Ż�** �� תΪ��������ջ��ȿ�����
+4. **С������ò���** �� ��Ϊ�� n��Сʱ����������졣
+
+---
+
+#### \U0001f4a1 **ʱ�临�Ӷȷ���**
+| ���       | ʱ�临�Ӷ� |
+|------------|------------|
+| ƽ�����    | O(n log n) |
+| ������    | O(n log n) |
+| ����*   | O(n\xb2)      |
+> *ע���������ÿ�λ��ּ���ƽ��ʱ��������/���������ҹ̶�ѡ�߽���Ϊpivot������ͨ�������������ȡ�еȲ��Թ�ܡ�*
+
+---
+
+#### \U0001f4da **�Ա����������㷨**
+| �㷨       | ����                     | ����               |
+|------------|--------------------------|-------------------|
+| ����       | ƽ��Ч�ʸߡ�ԭ������      | ���ȶ����������ݷֲ� |
+| �鲢����   | �ȶ����ʺ������ṹ        | �����ռ�         |
+| ������     | ����Ѻá�O(n)����        | ����ֲ��Խϲ�     |
+
+�����Ҫ��һ����չ������ǵݹ�ʵ�֡���·���ŵȣ������Ը�����Ŷ��
+2025-08-20 22:46:14,873 - ERROR - Stream Generation Error: Working outside of application context.
+
+This typically means that you attempted to use functionality that needed
+the current application. To solve this, set up an application context
+with app.app_context(). See the documentation for more information.
+2025-08-20 22:47:47,876 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:47:47,876 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:47:48,798 - WARNING -  * Debugger is active!
+2025-08-20 22:47:48,800 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:48:06,652 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:48:06,653 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:48:06,654 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:48:07,556 - WARNING -  * Debugger is active!
+2025-08-20 22:48:07,557 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:50:58,529 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:50:58,529 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:50:59,582 - WARNING -  * Debugger is active!
+2025-08-20 22:50:59,584 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:51:05,169 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:51:05,170 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\app.py', reloading
+2025-08-20 22:51:06,341 - WARNING -  * Debugger is active!
+2025-08-20 22:51:06,343 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 22:51:18,325 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:18] "GET / HTTP/1.1" 200 -
+2025-08-20 22:51:18,447 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:18] "GET /api/get_history/session_1755701478433 HTTP/1.1" 200 -
+2025-08-20 22:51:29,547 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:29] "POST /api/save_message HTTP/1.1" 200 -
+2025-08-20 22:51:29,969 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701492,"choices":[{"delta":{"role":"assistant","content":"您好"},"index":0}]}
+2025-08-20 22:51:29,969 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:29] "POST /api/get_ai_response HTTP/1.1" 200 -
+2025-08-20 22:51:30,022 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701492,"choices":[{"delta":{"role":"assistant","content":"！很高兴"},"index":0}]}
+2025-08-20 22:51:30,089 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701492,"choices":[{"delta":{"role":"assistant","content":"为您服务～"},"index":0}]}
+2025-08-20 22:51:30,188 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701493,"choices":[{"delta":{"role":"assistant","content":"无论是学习辅导、"},"index":0}]}
+2025-08-20 22:51:30,308 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701493,"choices":[{"delta":{"role":"assistant","content":"知识问答还是日常交流"},"index":0}]}
+2025-08-20 22:51:30,578 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701493,"choices":[{"delta":{"role":"assistant","content":"，我都会尽力帮您"},"index":0}]}
+2025-08-20 22:51:30,918 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701493,"choices":[{"delta":{"role":"assistant","content":"解决。有什么需要尽管告诉我吧"},"index":0}]}
+2025-08-20 22:51:30,968 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b3c74@dx198c7f6bb429a4b532","id":"cha000b3c74@dx198c7f6bb429a4b532","created":1755701493,"choices":[{"delta":{"role":"assistant","content":"！"},"index":0}],"usage":{"prompt_tokens":1,"completion_tokens":29,"total_tokens":30}}
+2025-08-20 22:51:30,969 - INFO - AI Raw Chunk: data: [DONE]
+2025-08-20 22:51:30,978 - INFO - AI Full Response: 您好！很高兴为您服务～无论是学习辅导、知识问答还是日常交流，我都会尽力帮您解决。有什么需要尽管告诉我吧！
+2025-08-20 22:51:50,431 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:50] "POST /api/save_message HTTP/1.1" 200 -
+2025-08-20 22:51:50,988 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701513,"choices":[{"delta":{"role":"assistant","content":"当然"},"index":0}]}
+2025-08-20 22:51:50,988 - INFO - 127.0.0.1 - - [20/Aug/2025 22:51:50] "POST /api/get_ai_response HTTP/1.1" 200 -
+2025-08-20 22:51:51,048 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701513,"choices":[{"delta":{"role":"assistant","content":"！以下是"},"index":0}]}
+2025-08-20 22:51:51,107 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701513,"choices":[{"delta":{"role":"assistant","content":"用 **Python"},"index":0}]}
+2025-08-20 22:51:51,197 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701514,"choices":[{"delta":{"role":"assistant","content":"** 实现的"},"index":0}]}
+2025-08-20 22:51:51,367 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701514,"choices":[{"delta":{"role":"assistant","content":"快速排序（QuickSort"},"index":0}]}
+2025-08-20 22:51:51,598 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701514,"choices":[{"delta":{"role":"assistant","content":"）算法示例：\n\n"},"index":0}]}
+2025-08-20 22:51:52,367 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701515,"choices":[{"delta":{"role":"assistant","content":"---\n\n### ✅ **"},"index":0}]}
+2025-08-20 22:51:52,698 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701515,"choices":[{"delta":{"role":"assistant","content":"递归版快速排序**\n```python"},"index":0}]}
+2025-08-20 22:51:53,097 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701515,"choices":[{"delta":{"role":"assistant","content":"\ndef quicksort(arr):\n"},"index":0}]}
+2025-08-20 22:51:53,468 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701516,"choices":[{"delta":{"role":"assistant","content":"    if len(arr) \u003c= "},"index":0}]}
+2025-08-20 22:51:54,057 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701516,"choices":[{"delta":{"role":"assistant","content":"1:\n        return arr  #"},"index":0}]}
+2025-08-20 22:51:54,437 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701517,"choices":[{"delta":{"role":"assistant","content":" 基线条件：空或单个"},"index":0}]}
+2025-08-20 22:51:55,007 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701517,"choices":[{"delta":{"role":"assistant","content":"元素已是有序\n    pivot = arr"},"index":0}]}
+2025-08-20 22:51:55,378 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701518,"choices":[{"delta":{"role":"assistant","content":"[len(arr) // 2"},"index":0}]}
+2025-08-20 22:51:55,777 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701518,"choices":[{"delta":{"role":"assistant","content":"]  # 选择中间元素作为"},"index":0}]}
+2025-08-20 22:51:56,137 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701518,"choices":[{"delta":{"role":"assistant","content":"基准值（也可选首/尾"},"index":0}]}
+2025-08-20 22:51:56,407 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701519,"choices":[{"delta":{"role":"assistant","content":"等策略）\n    left = ["},"index":0}]}
+2025-08-20 22:51:56,797 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701519,"choices":[{"delta":{"role":"assistant","content":"x for x in arr if x "},"index":0}]}
+2025-08-20 22:51:57,077 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701519,"choices":[{"delta":{"role":"assistant","content":"\u003c pivot]      # 小于基准"},"index":0}]}
+2025-08-20 22:51:57,437 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701520,"choices":[{"delta":{"role":"assistant","content":"的部分\n    middle = [x for"},"index":0}]}
+2025-08-20 22:51:57,717 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701520,"choices":[{"delta":{"role":"assistant","content":" x in arr if x == pivot"},"index":0}]}
+2025-08-20 22:51:58,097 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701520,"choices":[{"delta":{"role":"assistant","content":"]   # 等于基准的部分\n"},"index":0}]}
+2025-08-20 22:51:58,347 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701521,"choices":[{"delta":{"role":"assistant","content":"    right = [x for x in"},"index":0}]}
+2025-08-20 22:51:58,627 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701521,"choices":[{"delta":{"role":"assistant","content":" arr if x \u003e pivot]     "},"index":0}]}
+2025-08-20 22:51:58,907 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701521,"choices":[{"delta":{"role":"assistant","content":"# 大于基准的部分\n    return"},"index":0}]}
+2025-08-20 22:51:59,167 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701522,"choices":[{"delta":{"role":"assistant","content":" quicksort(left) + middle +"},"index":0}]}
+2025-08-20 22:51:59,467 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701522,"choices":[{"delta":{"role":"assistant","content":" quicksort(right)\n\n#"},"index":0}]}
+2025-08-20 22:51:59,727 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701522,"choices":[{"delta":{"role":"assistant","content":" 测试代码\nnums = ["},"index":0}]}
+2025-08-20 22:51:59,997 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701522,"choices":[{"delta":{"role":"assistant","content":"3, 6, 8,"},"index":0}]}
+2025-08-20 22:52:00,247 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701523,"choices":[{"delta":{"role":"assistant","content":" 10, 1, "},"index":0}]}
+2025-08-20 22:52:00,517 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701523,"choices":[{"delta":{"role":"assistant","content":"2, 1]\nsorted_"},"index":0}]}
+2025-08-20 22:52:00,727 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701523,"choices":[{"delta":{"role":"assistant","content":"nums = quicksort(nums"},"index":0}]}
+2025-08-20 22:52:00,977 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701523,"choices":[{"delta":{"role":"assistant","content":")\nprint(\"排序结果:\","},"index":0}]}
+2025-08-20 22:52:01,227 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701524,"choices":[{"delta":{"role":"assistant","content":" sorted_nums)\n```\n"},"index":0}]}
+2025-08-20 22:52:01,447 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701524,"choices":[{"delta":{"role":"assistant","content":"\n---\n\n### 🔄 **"},"index":0}]}
+2025-08-20 22:52:01,657 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701524,"choices":[{"delta":{"role":"assistant","content":"原"},"index":0}]}
+2025-08-20 22:52:01,927 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701524,"choices":[{"delta":{"role":"assistant","content":"地分区优化版"},"index":0}]}
+2025-08-20 22:52:02,187 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701525,"choices":[{"delta":{"role":"assistant","content":"（更高效的经典实现"},"index":0}]}
+2025-08-20 22:52:02,457 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701525,"choices":[{"delta":{"role":"assistant","content":"）**\n如果希望直接"},"index":0}]}
+2025-08-20 22:52:02,737 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701525,"choices":[{"delta":{"role":"assistant","content":"修改原始数组而不占用额外空间"},"index":0}]}
+2025-08-20 22:52:03,097 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701525,"choices":[{"delta":{"role":"assistant","content":"，可以使用双指针法进行原地"},"index":0}]}
+2025-08-20 22:52:03,447 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701526,"choices":[{"delta":{"role":"assistant","content":"交换：\n```python\ndef partition"},"index":0}]}
+2025-08-20 22:52:03,727 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701526,"choices":[{"delta":{"role":"assistant","content":"(low, high, arr):\n"},"index":0}]}
+2025-08-20 22:52:04,097 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701526,"choices":[{"delta":{"role":"assistant","content":"    i = low - 1         "},"index":0}]}
+2025-08-20 22:52:04,377 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701527,"choices":[{"delta":{"role":"assistant","content":"# i指向已处理区域的末尾\n"},"index":0}]}
+2025-08-20 22:52:04,747 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701527,"choices":[{"delta":{"role":"assistant","content":"    pivot = arr[high]   "},"index":0}]}
+2025-08-20 22:52:05,117 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701527,"choices":[{"delta":{"role":"assistant","content":"# 以最后一个元素为轴\n"},"index":0}]}
+2025-08-20 22:52:05,387 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701528,"choices":[{"delta":{"role":"assistant","content":"    for j in range(low,"},"index":0}]}
+2025-08-20 22:52:05,766 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701528,"choices":[{"delta":{"role":"assistant","content":" high):\n        if arr[j"},"index":0}]}
+2025-08-20 22:52:06,047 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701528,"choices":[{"delta":{"role":"assistant","content":"] \u003c= pivot:\n            i"},"index":0}]}
+2025-08-20 22:52:06,318 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701529,"choices":[{"delta":{"role":"assistant","content":" += 1\n            arr[i"},"index":0}]}
+2025-08-20 22:52:06,607 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701529,"choices":[{"delta":{"role":"assistant","content":"], arr[j] = arr["},"index":0}]}
+2025-08-20 22:52:06,997 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701529,"choices":[{"delta":{"role":"assistant","content":"j], arr[i]  #"},"index":0}]}
+2025-08-20 22:52:07,386 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701530,"choices":[{"delta":{"role":"assistant","content":" 交换位置\n    arr[i"},"index":0}]}
+2025-08-20 22:52:07,807 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701530,"choices":[{"delta":{"role":"assistant","content":"+1], arr[high] ="},"index":0}]}
+2025-08-20 22:52:08,216 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701531,"choices":[{"delta":{"role":"assistant","content":" arr[high], arr[i+"},"index":0}]}
+2025-08-20 22:52:08,657 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701531,"choices":[{"delta":{"role":"assistant","content":"1]  # 将轴放到"},"index":0}]}
+2025-08-20 22:52:09,456 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701532,"choices":[{"delta":{"role":"assistant","content":"正确位置\n    return i + "},"index":0}]}
+2025-08-20 22:52:09,877 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701532,"choices":[{"delta":{"role":"assistant","content":"1        # 返回轴的最终"},"index":0}]}
+2025-08-20 22:52:10,287 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701533,"choices":[{"delta":{"role":"assistant","content":"索引\n\ndef quicksort_in"},"index":0}]}
+2025-08-20 22:52:10,706 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701533,"choices":[{"delta":{"role":"assistant","content":"place(arr, low=None,"},"index":0}]}
+2025-08-20 22:52:11,016 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701533,"choices":[{"delta":{"role":"assistant","content":" high=None):\n    if low"},"index":0}]}
+2025-08-20 22:52:11,426 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701534,"choices":[{"delta":{"role":"assistant","content":" is None: low = 0\n"},"index":0}]}
+2025-08-20 22:52:11,726 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701534,"choices":[{"delta":{"role":"assistant","content":"    if high is None: high ="},"index":0}]}
+2025-08-20 22:52:12,026 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701534,"choices":[{"delta":{"role":"assistant","content":" len(arr) - 1\n"},"index":0}]}
+2025-08-20 22:52:12,318 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701535,"choices":[{"delta":{"role":"assistant","content":"    if low \u003c high:\n        "},"index":0}]}
+2025-08-20 22:52:12,626 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701535,"choices":[{"delta":{"role":"assistant","content":"pi = partition(low, high,"},"index":0}]}
+2025-08-20 22:52:12,916 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701535,"choices":[{"delta":{"role":"assistant","content":" arr)\n        quicksort_in"},"index":0}]}
+2025-08-20 22:52:13,206 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701536,"choices":[{"delta":{"role":"assistant","content":"place(arr, low, pi -"},"index":0}]}
+2025-08-20 22:52:13,506 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701536,"choices":[{"delta":{"role":"assistant","content":" 1)   # 左半"},"index":0}]}
+2025-08-20 22:52:13,747 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701536,"choices":[{"delta":{"role":"assistant","content":"部分递归排序\n        quicksort_"},"index":0}]}
+2025-08-20 22:52:13,976 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701536,"choices":[{"delta":{"role":"assistant","content":"inplace(arr, pi + "},"index":0}]}
+2025-08-20 22:52:14,276 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701537,"choices":[{"delta":{"role":"assistant","content":"1, high)  # 右"},"index":0}]}
+2025-08-20 22:52:14,576 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701537,"choices":[{"delta":{"role":"assistant","content":"半部分递归排序\n\n# "},"index":0}]}
+2025-08-20 22:52:14,866 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701537,"choices":[{"delta":{"role":"assistant","content":"测试代码\nnums = [5"},"index":0}]}
+2025-08-20 22:52:15,096 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701537,"choices":[{"delta":{"role":"assistant","content":", 3, 9, "},"index":0}]}
+2025-08-20 22:52:15,326 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701538,"choices":[{"delta":{"role":"assistant","content":"7, 1, 6,"},"index":0}]}
+2025-08-20 22:52:15,616 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701538,"choices":[{"delta":{"role":"assistant","content":" 4]\nquicksort_"},"index":0}]}
+2025-08-20 22:52:15,916 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701538,"choices":[{"delta":{"role":"assistant","content":"inplace(nums)\nprint"},"index":0}]}
+2025-08-20 22:52:16,137 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701538,"choices":[{"delta":{"role":"assistant","content":"(\"原地排序结果:\", num"},"index":0}]}
+2025-08-20 22:52:16,366 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701539,"choices":[{"delta":{"role":"assistant","content":"s)\n```\n\n---\n"},"index":0}]}
+2025-08-20 22:52:16,596 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701539,"choices":[{"delta":{"role":"assistant","content":"\n### 📌 **关键点解析**"},"index":0}]}
+2025-08-20 22:52:16,886 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701539,"choices":[{"delta":{"role":"assistant","content":"\n1. **分治思想**"},"index":0}]}
+2025-08-20 22:52:17,166 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701540,"choices":[{"delta":{"role":"assistant","content":"：每次选择一个“基准”（Pivo"},"index":0}]}
+2025-08-20 22:52:17,396 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701540,"choices":[{"delta":{"role":"assistant","content":"t），把数组分成两部分（比"},"index":0}]}
+2025-08-20 22:52:17,616 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701540,"choices":[{"delta":{"role":"assistant","content":"它小、比它大）。\n"},"index":0}]}
+2025-08-20 22:52:17,856 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701540,"choices":[{"delta":{"role":"assistant","content":"2. **时间复杂度**：平均"},"index":0}]}
+2025-08-20 22:52:18,066 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701540,"choices":[{"delta":{"role":"assistant","content":"情况 O(n log n)，最"},"index":0}]}
+2025-08-20 22:52:18,287 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701541,"choices":[{"delta":{"role":"assistant","content":"坏情况 O(n²)（"},"index":0}]}
+2025-08-20 22:52:18,506 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701541,"choices":[{"delta":{"role":"assistant","content":"当输入近乎有序时）。可通过随机"},"index":0}]}
+2025-08-20 22:52:18,726 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701541,"choices":[{"delta":{"role":"assistant","content":"选 Pivot 避免最坏"},"index":0}]}
+2025-08-20 22:52:18,946 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701541,"choices":[{"delta":{"role":"assistant","content":"情况。\n3. **空间复杂度"},"index":0}]}
+2025-08-20 22:52:19,166 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"**：非原地版本需 O"},"index":0}]}
+2025-08-20 22:52:19,386 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"(n)，原地版本只需 O"},"index":0}]}
+2025-08-20 22:52:19,396 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"(log n) 栈空间（"},"index":0}]}
+2025-08-20 22:52:19,406 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"递归深度）。\n\n---\n\n"},"index":0}]}
+2025-08-20 22:52:19,416 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"### 💡 **扩展建议**\n"},"index":0}]}
+2025-08-20 22:52:19,426 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"- 如果数据量大且追求稳定性，可以考虑"},"index":0}]}
+2025-08-20 22:52:19,436 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"归"},"index":0}]}
+2025-08-20 22:52:19,446 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"并排序；若"},"index":0}]}
+2025-08-20 22:52:19,456 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"内存有限，堆排序"},"index":0}]}
+2025-08-20 22:52:19,466 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"也是不错的替代方案。\n"},"index":0}]}
+2025-08-20 22:52:19,476 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"- 实际工程中，Python"},"index":0}]}
+2025-08-20 22:52:19,486 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"内置的 `list.sort()`"},"index":0}]}
+2025-08-20 22:52:19,496 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":" 已经高度优化（基于Timsort"},"index":0}]}
+2025-08-20 22:52:19,506 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"混合算法），通常比手写快排"},"index":0}]}
+2025-08-20 22:52:19,516 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"更快😊\n\n需要其他语言版本的"},"index":0}]}
+2025-08-20 22:52:19,526 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"实现吗？比如C++/Java"},"index":0}]}
+2025-08-20 22:52:19,566 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000c3c45@dx198c7f70ce0b8f2532","id":"cha000c3c45@dx198c7f70ce0b8f2532","created":1755701542,"choices":[{"delta":{"role":"assistant","content":"？"},"index":0}],"usage":{"prompt_tokens":34,"completion_tokens":809,"total_tokens":843}}
+2025-08-20 22:52:19,566 - INFO - AI Raw Chunk: data: [DONE]
+2025-08-20 22:52:19,566 - INFO - AI Full Response: 当然！以下是用 **Python** 实现的快速排序（QuickSort）算法示例：
+
+---
+
+### ✅ **递归版快速排序**
+```python
+def quicksort(arr):
+    if len(arr) <= 1:
+        return arr  # 基线条件：空或单个元素已是有序
+    pivot = arr[len(arr) // 2]  # 选择中间元素作为基准值（也可选首/尾等策略）
+    left = [x for x in arr if x < pivot]      # 小于基准的部分
+    middle = [x for x in arr if x == pivot]   # 等于基准的部分
+    right = [x for x in arr if x > pivot]     # 大于基准的部分
+    return quicksort(left) + middle + quicksort(right)
+
+# 测试代码
+nums = [3, 6, 8, 10, 1, 2, 1]
+sorted_nums = quicksort(nums)
+print("排序结果:", sorted_nums)
+```
+
+---
+
+### 🔄 **原地分区优化版（更高效的经典实现）**
+如果希望直接修改原始数组而不占用额外空间，可以使用双指针法进行原地交换：
+```python
+def partition(low, high, arr):
+    i = low - 1         # i指向已处理区域的末尾
+    pivot = arr[high]   # 以最后一个元素为轴
+    for j in range(low, high):
+        if arr[j] <= pivot:
+            i += 1
+            arr[i], arr[j] = arr[j], arr[i]  # 交换位置
+    arr[i+1], arr[high] = arr[high], arr[i+1]  # 将轴放到正确位置
+    return i + 1        # 返回轴的最终索引
+
+def quicksort_inplace(arr, low=None, high=None):
+    if low is None: low = 0
+    if high is None: high = len(arr) - 1
+    if low < high:
+        pi = partition(low, high, arr)
+        quicksort_inplace(arr, low, pi - 1)   # 左半部分递归排序
+        quicksort_inplace(arr, pi + 1, high)  # 右半部分递归排序
+
+# 测试代码
+nums = [5, 3, 9, 7, 1, 6, 4]
+quicksort_inplace(nums)
+print("原地排序结果:", nums)
+```
+
+---
+
+### 📌 **关键点解析**
+1. **分治思想**：每次选择一个“基准”（Pivot），把数组分成两部分（比它小、比它大）。
+2. **时间复杂度**：平均情况 O(n log n)，最坏情况 O(n²)（当输入近乎有序时）。可通过随机选 Pivot 避免最坏情况。
+3. **空间复杂度**：非原地版本需 O(n)，原地版本只需 O(log n) 栈空间（递归深度）。
+
+---
+
+### 💡 **扩展建议**
+- 如果数据量大且追求稳定性，可以考虑归并排序；若内存有限，堆排序也是不错的替代方案。
+- 实际工程中，Python内置的 `list.sort()` 已经高度优化（基于Timsort混合算法），通常比手写快排更快😊
+
+需要其他语言版本的实现吗？比如C++/Java？
+2025-08-20 23:00:19,605 - INFO - 127.0.0.1 - - [20/Aug/2025 23:00:19] "GET / HTTP/1.1" 200 -
+2025-08-20 23:00:19,878 - INFO - 127.0.0.1 - - [20/Aug/2025 23:00:19] "GET /api/get_history/session_1755702019851 HTTP/1.1" 200 -
+2025-08-20 23:00:25,146 - INFO - 127.0.0.1 - - [20/Aug/2025 23:00:25] "POST /api/save_message HTTP/1.1" 200 -
+2025-08-20 23:00:25,605 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"当然"},"index":0}]}
+2025-08-20 23:00:25,605 - INFO - 127.0.0.1 - - [20/Aug/2025 23:00:25] "POST /api/get_ai_response HTTP/1.1" 200 -
+2025-08-20 23:00:25,654 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"！以下是"},"index":0}]}
+2025-08-20 23:00:25,724 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"用 **Python"},"index":0}]}
+2025-08-20 23:00:25,824 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"** 实现的"},"index":0}]}
+2025-08-20 23:00:25,945 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"快速排序（QuickSort"},"index":0}]}
+2025-08-20 23:00:26,085 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702028,"choices":[{"delta":{"role":"assistant","content":"）算法，包含详细的注释"},"index":0}]}
+2025-08-20 23:00:26,914 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702029,"choices":[{"delta":{"role":"assistant","content":"和示例：\n\n---\n"},"index":0}]}
+2025-08-20 23:00:27,324 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702030,"choices":[{"delta":{"role":"assistant","content":"\n### ✅ **原理简介**"},"index":0}]}
+2025-08-20 23:00:27,724 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702030,"choices":[{"delta":{"role":"assistant","content":"  \n快速排序是一种分治"},"index":0}]}
+2025-08-20 23:00:28,094 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702030,"choices":[{"delta":{"role":"assistant","content":"思想的高效排序算法：  \n"},"index":0}]}
+2025-08-20 23:00:28,404 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702031,"choices":[{"delta":{"role":"assistant","content":"1️⃣ **选基准值**"},"index":0}]}
+2025-08-20 23:00:28,814 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702031,"choices":[{"delta":{"role":"assistant","content":"（通常取第一个/最后一个元素）；"},"index":0}]}
+2025-08-20 23:00:29,554 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702032,"choices":[{"delta":{"role":"assistant","content":"  \n2️⃣ **分区"},"index":0}]}
+2025-08-20 23:00:29,924 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702032,"choices":[{"delta":{"role":"assistant","content":"操作**：将数组分为两部分，左边"},"index":0}]}
+2025-08-20 23:00:30,274 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702033,"choices":[{"delta":{"role":"assistant","content":"小于"},"index":0}]}
+2025-08-20 23:00:30,654 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702033,"choices":[{"delta":{"role":"assistant","content":"基准，右边大于"},"index":0}]}
+2025-08-20 23:00:31,014 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702033,"choices":[{"delta":{"role":"assistant","content":"基准；  \n"},"index":0}]}
+2025-08-20 23:00:31,364 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702034,"choices":[{"delta":{"role":"assistant","content":"3️⃣ **递归处理"},"index":0}]}
+2025-08-20 23:00:31,654 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702034,"choices":[{"delta":{"role":"assistant","content":"左右子数组**。  "},"index":0}]}
+2025-08-20 23:00:32,014 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702034,"choices":[{"delta":{"role":"assistant","content":"\n平均时间复杂度为 O(n"},"index":0}]}
+2025-08-20 23:00:32,374 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702035,"choices":[{"delta":{"role":"assistant","content":" log n)，最坏情况 O("},"index":0}]}
+2025-08-20 23:00:32,764 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702035,"choices":[{"delta":{"role":"assistant","content":"n²)（但通过优化可以避免"},"index":0}]}
+2025-08-20 23:00:33,154 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702036,"choices":[{"delta":{"role":"assistant","content":"）。\n\n---\n\n### "},"index":0}]}
+2025-08-20 23:00:33,564 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702036,"choices":[{"delta":{"role":"assistant","content":"🧠 Python代码实现\n"},"index":0}]}
+2025-08-20 23:00:33,948 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702036,"choices":[{"delta":{"role":"assistant","content":"```python\ndef quick_sort("},"index":0}]}
+2025-08-20 23:00:34,224 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702037,"choices":[{"delta":{"role":"assistant","content":"arr):\n    # 如果数组长度"},"index":0}]}
+2025-08-20 23:00:34,614 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702037,"choices":[{"delta":{"role":"assistant","content":"\u003c=1，直接返回（递归"},"index":0}]}
+2025-08-20 23:00:34,904 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702037,"choices":[{"delta":{"role":"assistant","content":"终止条件）\n    if len("},"index":0}]}
+2025-08-20 23:00:35,274 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702038,"choices":[{"delta":{"role":"assistant","content":"arr) \u003c= 1:\n        "},"index":0}]}
+2025-08-20 23:00:35,654 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702038,"choices":[{"delta":{"role":"assistant","content":"return arr\n    \n    # "},"index":0}]}
+2025-08-20 23:00:36,034 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702038,"choices":[{"delta":{"role":"assistant","content":"选择中间元素作为基准值（避免"},"index":0}]}
+2025-08-20 23:00:36,408 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702039,"choices":[{"delta":{"role":"assistant","content":"最差情况）\n    pivot ="},"index":0}]}
+2025-08-20 23:00:36,824 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702039,"choices":[{"delta":{"role":"assistant","content":" arr[len(arr) // "},"index":0}]}
+2025-08-20 23:00:37,214 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702040,"choices":[{"delta":{"role":"assistant","content":"2]\n    \n    # "},"index":0}]}
+2025-08-20 23:00:37,625 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702040,"choices":[{"delta":{"role":"assistant","content":"定义三个列表分别存储小于、等于"},"index":0}]}
+2025-08-20 23:00:37,924 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702040,"choices":[{"delta":{"role":"assistant","content":"、大于基准的元素\n    left ="},"index":0}]}
+2025-08-20 23:00:38,324 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702041,"choices":[{"delta":{"role":"assistant","content":" [x for x in arr if x"},"index":0}]}
+2025-08-20 23:00:38,744 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702041,"choices":[{"delta":{"role":"assistant","content":" \u003c pivot]     # 比"},"index":0}]}
+2025-08-20 23:00:39,044 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702041,"choices":[{"delta":{"role":"assistant","content":"基准小的部分\n    middle = ["},"index":0}]}
+2025-08-20 23:00:39,444 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702042,"choices":[{"delta":{"role":"assistant","content":"x for x in arr if x =="},"index":0}]}
+2025-08-20 23:00:39,754 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702042,"choices":[{"delta":{"role":"assistant","content":" pivot] # 与基准相等"},"index":0}]}
+2025-08-20 23:00:40,074 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702042,"choices":[{"delta":{"role":"assistant","content":"的部分\n    right = [x for"},"index":0}]}
+2025-08-20 23:00:40,374 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702043,"choices":[{"delta":{"role":"assistant","content":" x in arr if x \u003e pivot"},"index":0}]}
+2025-08-20 23:00:40,804 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702043,"choices":[{"delta":{"role":"assistant","content":"]    # 比基准大的部分"},"index":0}]}
+2025-08-20 23:00:41,113 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702043,"choices":[{"delta":{"role":"assistant","content":"\n    \n    # 递归排序"},"index":0}]}
+2025-08-20 23:00:41,514 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702044,"choices":[{"delta":{"role":"assistant","content":"左右子数组 + 合并结果\n"},"index":0}]}
+2025-08-20 23:00:41,824 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702044,"choices":[{"delta":{"role":"assistant","content":"    return quick_sort(left)"},"index":0}]}
+2025-08-20 23:00:42,123 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702045,"choices":[{"delta":{"role":"assistant","content":" + middle + quick_sort(right"},"index":0}]}
+2025-08-20 23:00:42,534 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702045,"choices":[{"delta":{"role":"assistant","content":")\n\n# 测试样例"},"index":0}]}
+2025-08-20 23:00:42,844 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702045,"choices":[{"delta":{"role":"assistant","content":"\nif __name__ == \"__"},"index":0}]}
+2025-08-20 23:00:43,153 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702046,"choices":[{"delta":{"role":"assistant","content":"main__\":\n    nums ="},"index":0}]}
+2025-08-20 23:00:43,473 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702046,"choices":[{"delta":{"role":"assistant","content":" [3, 6, 8"},"index":0}]}
+2025-08-20 23:00:43,913 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702046,"choices":[{"delta":{"role":"assistant","content":", 10, 1,"},"index":0}]}
+2025-08-20 23:00:44,223 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702047,"choices":[{"delta":{"role":"assistant","content":" 2, 1]\n    "},"index":0}]}
+2025-08-20 23:00:44,659 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702047,"choices":[{"delta":{"role":"assistant","content":"print(\"原始数组:\", nums"},"index":0}]}
+2025-08-20 23:00:44,963 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702047,"choices":[{"delta":{"role":"assistant","content":")\n    sorted_nums ="},"index":0}]}
+2025-08-20 23:00:45,373 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702048,"choices":[{"delta":{"role":"assistant","content":" quick_sort(nums)\n"},"index":0}]}
+2025-08-20 23:00:45,685 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702048,"choices":[{"delta":{"role":"assistant","content":"    print(\"排序后:\", sorted"},"index":0}]}
+2025-08-20 23:00:45,993 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702048,"choices":[{"delta":{"role":"assistant","content":"_nums)\n```\n\n"},"index":0}]}
+2025-08-20 23:00:46,283 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702049,"choices":[{"delta":{"role":"assistant","content":"---\n\n### 📌 变"},"index":0}]}
+2025-08-20 23:00:46,593 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702049,"choices":[{"delta":{"role":"assistant","content":"体对比（原地修改版 -"},"index":0}]}
+2025-08-20 23:00:46,834 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702049,"choices":[{"delta":{"role":"assistant","content":" In-place Version）🔥\n上面的"},"index":0}]}
+2025-08-20 23:00:47,133 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702050,"choices":[{"delta":{"role":"assistant","content":"版本需要额外空间，下面是更经典的"},"index":0}]}
+2025-08-20 23:00:47,383 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702050,"choices":[{"delta":{"role":"assistant","content":"**原地分区法**（Lo"},"index":0}]}
+2025-08-20 23:00:47,683 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702050,"choices":[{"delta":{"role":"assistant","content":"muto Partition Scheme）：\n"},"index":0}]}
+2025-08-20 23:00:47,993 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702050,"choices":[{"delta":{"role":"assistant","content":"```python\ndef partition(arr,"},"index":0}]}
+2025-08-20 23:00:48,283 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702051,"choices":[{"delta":{"role":"assistant","content":" low, high):\n    # "},"index":0}]}
+2025-08-20 23:00:48,593 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702051,"choices":[{"delta":{"role":"assistant","content":"以最后一个元素为基准\n    i"},"index":0}]}
+2025-08-20 23:00:48,993 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702051,"choices":[{"delta":{"role":"assistant","content":" = low - 1      # i"},"index":0}]}
+2025-08-20 23:00:49,233 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702052,"choices":[{"delta":{"role":"assistant","content":"指向已处理区域的尾部\n    for"},"index":0}]}
+2025-08-20 23:00:49,473 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702052,"choices":[{"delta":{"role":"assistant","content":" j in range(low, high):"},"index":0}]}
+2025-08-20 23:00:49,713 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702052,"choices":[{"delta":{"role":"assistant","content":"\n        if arr[j] \u003c="},"index":0}]}
+2025-08-20 23:00:49,943 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702052,"choices":[{"delta":{"role":"assistant","content":" arr[high]:\n            i +="},"index":0}]}
+2025-08-20 23:00:50,243 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702053,"choices":[{"delta":{"role":"assistant","content":" 1\n            arr[i],"},"index":0}]}
+2025-08-20 23:00:50,483 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702053,"choices":[{"delta":{"role":"assistant","content":" arr[j] = arr[j"},"index":0}]}
+2025-08-20 23:00:50,723 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702053,"choices":[{"delta":{"role":"assistant","content":"], arr[i]  # "},"index":0}]}
+2025-08-20 23:00:50,963 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702053,"choices":[{"delta":{"role":"assistant","content":"交换位置\n    arr[i+"},"index":0}]}
+2025-08-20 23:00:51,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702054,"choices":[{"delta":{"role":"assistant","content":"1], arr[high] = arr"},"index":0}]}
+2025-08-20 23:00:51,503 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702054,"choices":[{"delta":{"role":"assistant","content":"[high], arr[i+1"},"index":0}]}
+2025-08-20 23:00:51,803 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702054,"choices":[{"delta":{"role":"assistant","content":"]  # 把基准放到正确"},"index":0}]}
+2025-08-20 23:00:52,114 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702054,"choices":[{"delta":{"role":"assistant","content":"位置\n    return i + 1"},"index":0}]}
+2025-08-20 23:00:52,423 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702055,"choices":[{"delta":{"role":"assistant","content":"     # 返回基准索引\n\n"},"index":0}]}
+2025-08-20 23:00:52,843 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702055,"choices":[{"delta":{"role":"assistant","content":"def quicksort_inplace(arr"},"index":0}]}
+2025-08-20 23:00:53,264 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702056,"choices":[{"delta":{"role":"assistant","content":", low=0, high=None"},"index":0}]}
+2025-08-20 23:00:53,683 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702056,"choices":[{"delta":{"role":"assistant","content":"):\n    if high is None:"},"index":0}]}
+2025-08-20 23:00:53,993 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702056,"choices":[{"delta":{"role":"assistant","content":"\n        high = len(arr)"},"index":0}]}
+2025-08-20 23:00:54,303 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702057,"choices":[{"delta":{"role":"assistant","content":" - 1\n    if low "},"index":0}]}
+2025-08-20 23:00:54,613 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702057,"choices":[{"delta":{"role":"assistant","content":"\u003c high:\n        pi = partition("},"index":0}]}
+2025-08-20 23:00:54,923 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702057,"choices":[{"delta":{"role":"assistant","content":"arr, low, high)       #"},"index":0}]}
+2025-08-20 23:00:55,223 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702058,"choices":[{"delta":{"role":"assistant","content":" pi是划分点\n        quicksort"},"index":0}]}
+2025-08-20 23:00:55,533 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702058,"choices":[{"delta":{"role":"assistant","content":"_inplace(arr, low,"},"index":0}]}
+2025-08-20 23:00:55,833 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702058,"choices":[{"delta":{"role":"assistant","content":" pi - 1)  # "},"index":0}]}
+2025-08-20 23:00:56,143 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702059,"choices":[{"delta":{"role":"assistant","content":"递归左半部分\n        quicksort"},"index":0}]}
+2025-08-20 23:00:56,553 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702059,"choices":[{"delta":{"role":"assistant","content":"_inplace(arr, pi +"},"index":0}]}
+2025-08-20 23:00:56,793 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702059,"choices":[{"delta":{"role":"assistant","content":" 1, high) # 递归"},"index":0}]}
+2025-08-20 23:00:57,103 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702059,"choices":[{"delta":{"role":"assistant","content":"右半部分\n\n# 测试"},"index":0}]}
+2025-08-20 23:00:57,333 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702060,"choices":[{"delta":{"role":"assistant","content":"\narr = [10,7"},"index":0}]}
+2025-08-20 23:00:57,583 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702060,"choices":[{"delta":{"role":"assistant","content":",8,9,1,5"},"index":0}]}
+2025-08-20 23:00:57,883 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702060,"choices":[{"delta":{"role":"assistant","content":"]\nquicksort_inplace"},"index":0}]}
+2025-08-20 23:00:58,183 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702061,"choices":[{"delta":{"role":"assistant","content":"(arr)\nprint(\"原地"},"index":0}]}
+2025-08-20 23:00:58,493 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702061,"choices":[{"delta":{"role":"assistant","content":"排序结果:\", arr)  #"},"index":0}]}
+2025-08-20 23:00:58,793 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702061,"choices":[{"delta":{"role":"assistant","content":" 输出: [1,5,"},"index":0}]}
+2025-08-20 23:00:59,093 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702061,"choices":[{"delta":{"role":"assistant","content":"7,8,9,10"},"index":0}]}
+2025-08-20 23:00:59,333 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702062,"choices":[{"delta":{"role":"assistant","content":"]\n```\n\n---\n\n"},"index":0}]}
+2025-08-20 23:00:59,573 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702062,"choices":[{"delta":{"role":"assistant","content":"### 💡关键点总结\n| "},"index":0}]}
+2025-08-20 23:00:59,883 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702062,"choices":[{"delta":{"role":"assistant","content":"特性                | 说明                                                                 |"},"index":0}]}
+2025-08-20 23:01:00,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702063,"choices":[{"delta":{"role":"assistant","content":"\n|---------------------|----------------------------------------------------------------------|"},"index":0}]}
+2025-08-20 23:01:00,503 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702063,"choices":[{"delta":{"role":"assistant","content":"\n| **不稳定**           | "},"index":0}]}
+2025-08-20 23:01:00,813 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702063,"choices":[{"delta":{"role":"assistant","content":"相同元素的相对顺序可能改变                                            "},"index":0}]}
+2025-08-20 23:01:01,223 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702064,"choices":[{"delta":{"role":"assistant","content":" |\n| **空间效率**        "},"index":0}]}
+2025-08-20 23:01:01,533 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702064,"choices":[{"delta":{"role":"assistant","content":" | 非原地版需O"},"index":0}]}
+2025-08-20 23:01:01,845 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702064,"choices":[{"delta":{"role":"assistant","content":"(n)辅助空间；原地"},"index":0}]}
+2025-08-20 23:01:02,252 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702065,"choices":[{"delta":{"role":"assistant","content":"版只需O(log n)栈"},"index":0}]}
+2025-08-20 23:01:02,563 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702065,"choices":[{"delta":{"role":"assistant","content":"空间（递归深度）              |\n"},"index":0}]}
+2025-08-20 23:01:02,873 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702065,"choices":[{"delta":{"role":"assistant","content":"| **优化技巧**         | "},"index":0}]}
+2025-08-20 23:01:03,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702066,"choices":[{"delta":{"role":"assistant","content":"三数取中法选基准、"},"index":0}]}
+2025-08-20 23:01:03,612 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702066,"choices":[{"delta":{"role":"assistant","content":"短序列改用插入排序等                                "},"index":0}]}
+2025-08-20 23:01:04,032 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702066,"choices":[{"delta":{"role":"assistant","content":" |\n| **适用场景**        "},"index":0}]}
+2025-08-20 23:01:04,443 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702067,"choices":[{"delta":{"role":"assistant","content":" | 大规模乱序数据的通用排序"},"index":0}]}
+2025-08-20 23:01:04,753 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702067,"choices":[{"delta":{"role":"assistant","content":"，尤其在内存受限时推荐原地"},"index":0}]}
+2025-08-20 23:01:05,173 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"版本                   |\n\n---\n\n"},"index":0}]}
+2025-08-20 23:01:05,183 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"### 🌰运行示例\n输入："},"index":0}]}
+2025-08-20 23:01:05,193 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"`[3, 6, "},"index":0}]}
+2025-08-20 23:01:05,203 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"8, 10, 1"},"index":0}]}
+2025-08-20 23:01:05,213 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":", 2, 1]`"},"index":0}]}
+2025-08-20 23:01:05,222 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"  \n输出：`[1"},"index":0}]}
+2025-08-20 23:01:05,233 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":", 1, 2, "},"index":0}]}
+2025-08-20 23:01:05,243 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":"3, 6, 8,"},"index":0}]}
+2025-08-20 23:01:05,283 - INFO - AI Raw Chunk: data: {"code":0,"message":"Success","sid":"cha000b5e34@dx198c7fee78db894532","id":"cha000b5e34@dx198c7fee78db894532","created":1755702068,"choices":[{"delta":{"role":"assistant","content":" 10]`"},"index":0}],"usage":{"prompt_tokens":4,"completion_tokens":987,"total_tokens":991}}
+2025-08-20 23:01:05,283 - INFO - AI Raw Chunk: data: [DONE]
+2025-08-20 23:01:05,283 - INFO - AI Full Response: 当然！以下是用 **Python** 实现的快速排序（QuickSort）算法，包含详细的注释和示例：
+
+---
+
+### ✅ **原理简介**  
+快速排序是一种分治思想的高效排序算法：  
+1️⃣ **选基准值**（通常取第一个/最后一个元素）；  
+2️⃣ **分区操作**：将数组分为两部分，左边小于基准，右边大于基准；  
+3️⃣ **递归处理左右子数组**。  
+平均时间复杂度为 O(n log n)，最坏情况 O(n²)（但通过优化可以避免）。
+
+---
+
+### 🧠 Python代码实现
+```python
+def quick_sort(arr):
+    # 如果数组长度<=1，直接返回（递归终止条件）
+    if len(arr) <= 1:
+        return arr
+    
+    # 选择中间元素作为基准值（避免最差情况）
+    pivot = arr[len(arr) // 2]
+    
+    # 定义三个列表分别存储小于、等于、大于基准的元素
+    left = [x for x in arr if x < pivot]     # 比基准小的部分
+    middle = [x for x in arr if x == pivot] # 与基准相等的部分
+    right = [x for x in arr if x > pivot]    # 比基准大的部分
+    
+    # 递归排序左右子数组 + 合并结果
+    return quick_sort(left) + middle + quick_sort(right)
+
+# 测试样例
+if __name__ == "__main__":
+    nums = [3, 6, 8, 10, 1, 2, 1]
+    print("原始数组:", nums)
+    sorted_nums = quick_sort(nums)
+    print("排序后:", sorted_nums)
+```
+
+---
+
+### 📌 变体对比（原地修改版 - In-place Version）🔥
+上面的版本需要额外空间，下面是更经典的**原地分区法**（Lomuto Partition Scheme）：
+```python
+def partition(arr, low, high):
+    # 以最后一个元素为基准
+    i = low - 1      # i指向已处理区域的尾部
+    for j in range(low, high):
+        if arr[j] <= arr[high]:
+            i += 1
+            arr[i], arr[j] = arr[j], arr[i]  # 交换位置
+    arr[i+1], arr[high] = arr[high], arr[i+1]  # 把基准放到正确位置
+    return i + 1     # 返回基准索引
+
+def quicksort_inplace(arr, low=0, high=None):
+    if high is None:
+        high = len(arr) - 1
+    if low < high:
+        pi = partition(arr, low, high)       # pi是划分点
+        quicksort_inplace(arr, low, pi - 1)  # 递归左半部分
+        quicksort_inplace(arr, pi + 1, high) # 递归右半部分
+
+# 测试
+arr = [10,7,8,9,1,5]
+quicksort_inplace(arr)
+print("原地排序结果:", arr)  # 输出: [1,5,7,8,9,10]
+```
+
+---
+
+### 💡关键点总结
+| 特性                | 说明                                                                 |
+|---------------------|----------------------------------------------------------------------|
+| **不稳定**           | 相同元素的相对顺序可能改变                                             |
+| **空间效率**         | 非原地版需O(n)辅助空间；原地版只需O(log n)栈空间（递归深度）              |
+| **优化技巧**         | 三数取中法选基准、短序列改用插入排序等                                 |
+| **适用场景**         | 大规模乱序数据的通用排序，尤其在内存受限时推荐原地版本                   |
+
+---
+
+### 🌰运行示例
+输入：`[3, 6, 8, 10, 1, 2, 1]`  
+输出：`[1, 1, 2, 3, 6, 8, 10]`
+2025-08-20 23:17:26,926 - INFO -  * Detected change in 'D:\\PythonCode\\chat-ai (2)\\bubble_sort.py', reloading
+2025-08-20 23:17:28,649 - WARNING -  * Debugger is active!
+2025-08-20 23:17:28,652 - INFO -  * Debugger PIN: 679-605-585
+2025-08-20 23:23:15,591 - INFO -  * Detected change in 'D:\\Anaconda\\Scripts\\conda-script.py', reloading
+2025-08-20 23:23:16,889 - WARNING -  * Debugger is active!
+2025-08-20 23:23:16,891 - INFO -  * Debugger PIN: 679-605-585

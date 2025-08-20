@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冒泡排序算法演示</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    
+    <!-- 配置Tailwind自定义主题 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        dark: '#1D2129',
+                        light: '#F2F3F5',
+                        'gray-light': '#E5E6EB',
+                        'gray-medium': '#C9CDD4',
+                        'gray-dark': '#86909C'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 4px 12px rgba(0, 0, 0, 0.05)',
+                        'hover': '0 8px 24px rgba(0, 0, 0, 0.1)',
+                    }
+                },
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scrollbar-hide {
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+            }
+            .scrollbar-hide::-webkit-scrollbar {
+                display: none;
+            }
+            .text-shadow {
+                text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            }
+            .bg-gradient {
+                background: linear-gradient(135deg, #165DFF 0%, #0A3CA0 100%);
+            }
+        }
+    </style>
+
+    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+
+</head>
+<body class="font-inter bg-light text-dark min-h-screen flex flex-col">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <div class="bg-gradient text-white p-2 rounded-lg">
+                    <i class="fa fa-code"></i>
+                </div>
+                <h1 class="text-xl font-bold text-primary">冒泡排序算法演示</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="flex-1 container mx-auto px-4 py-6 flex flex-col max-w-4xl">
+        <div id="formatted-content" class="space-y-6"></div>
+    </main>
+
+    <script src="formatAIResponse.js"></script>
+    <script>
+        // 提供的冒泡排序算法文本
+        const rawAIResponse = `当然！以下是用 Python 实现的**冒泡排序算法**，并附有详细注释和示例： --- ### ✅ **核心思想** 重复遍历数组，比较相邻元素的大小，如果顺序错误（前大后小），就交换它们的位置。这样每一轮都会将当前未排序部分的最大值“冒泡”到正确的位置。 --- ## 🔧 Python 实现代码如下： \`\`\`python def bubble_sort(arr): n = len(arr) # 外层循环控制遍历次数，最多需要 n−1 次 for i in range(n - 1): # 内层循环进行相邻元素的比较与交换 swapped = False # 优化标志：本轮是否发生过交换？ for j in range(n - i - 1): if arr[j] > arr[j + 1]: # 如果前面的数比后面的大，则交换两者 arr[j], arr[j + 1] = arr[j + 1], arr[j] swapped = True # 如果某次没有发生任何交换，说明已经有序，提前结束排序 if not swapped: break return arr \`\`\` --- ## 📌 示例用法： \`\`\`python nums = [64, 34, 25, 12, 22, 11, 90] sorted_list = bubble_sort(nums.copy()) print("原始列表:", nums) # 输出: [64, 34, 25, 12, 22, 11, 90] print("排序后列表:", sorted_list) # 输出: [11, 12, 22, 25, 34, 64, 90] \`\`\` --- ## 💡特点说明： | 特性 | 描述 | |------|------| | **稳定性** | ✔️ 稳定排序（相等元素的相对位置不变） | | **时间复杂度** | O(n²)，适合小规模数据；对大规模效率较低 | | **空间复杂度** | O(1)，原地排序，不需额外空间 | | **改进点** | 加入 \`swapped\` 判断可减少不必要的迭代次数 | --- ## 🔍可视化过程举例（以 \[5, 3, 8, 4\] 为例）： 1. 第一轮： - 比较 5 & 3 → 交换 → \[3,5,8,4\] - 比较 5 & 8 → 不换 - 比较 8 & 4 → 交换 → \[3,5,4,8\] ← 最大值 8 已归位 2. 第二轮： - 比较 3 & 5 → 不换 - 比较 5 & 4 → 交换 → \[3,4,5,8\] ← 次大值 5 归位 3. 第三轮： - 比较 3 & 4 → 不换 → 完成排序 --- 如果你希望看到每一步的状态变化或者想要其他语言版本（如 C++ / Java），也可以告诉我哦！`;
+
+        // 格式化处理
+        const formattedHTML = formatAIResponse(rawAIResponse);
+
+        // 将格式化后的HTML插入到页面中
+        document.getElementById('formatted-content').innerHTML = formattedHTML;
+
+        // 初始化代码高亮
+        document.addEventListener('DOMContentLoaded', function() {
+            const codeBlocks = document.querySelectorAll('pre code');
+            codeBlocks.forEach(function(block) {
+                Prism.highlightElement(block);
+            });
+        });
+    </script>
+</body>
+</html>
